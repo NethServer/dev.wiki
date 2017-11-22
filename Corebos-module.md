@@ -19,7 +19,7 @@
 - Other options:
   - URL: /corebos
   - Docroot: /var/www/html/corebos
-
+- HTTPS redirection
 
 
 # External resources
