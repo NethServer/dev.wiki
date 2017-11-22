@@ -21,6 +21,9 @@
   - Docroot: /var/www/html/corebos
 - HTTPS redirection
 
+# Backup
+
+- Storage folder should be inside the backup, move it under `/var/lib/nethserver/` or add it to the backup
 
 # External resources
 
