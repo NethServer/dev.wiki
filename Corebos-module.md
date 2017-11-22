@@ -7,6 +7,7 @@
 
 # Installation
 
+- Git clone https://github.com/tsolucio/corebos
 - Empty db schema: default credentials "admin / admin"
 - Privilege files
 - Script for settings permissions
