@@ -4,6 +4,7 @@
 - PHP FPM
 - PHP 7: https://www.softwarecollections.org/en/scls/rhscl/rh-php71/
 - MariaDB 5.5
+- PHP composer
 
 # Installation
 
