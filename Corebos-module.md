@@ -7,14 +7,19 @@
 
 # Installation
 
-- Empty db schema
+- Empty db schema: default credentials "admin / admin"
+- Privilege files
 - Script for settings permissions
 - Edit Corebos configuration file: `config.inc.php` (template)
 - PHP configuration from documentation with these exceptions:
   - error_reporting E_ALL & ~ E_NOTICE & ~ E_WARNING & ~ E_DEPRECATED
   - display_errors off
   - post_max_size 256M
-  - 
+- Other options:
+  - URL: /corebos
+  - Docroot: /var/www/html/corebos
+
+
 
 # External resources
 
