@@ -10,7 +10,7 @@
 
 - Git clone https://github.com/tsolucio/corebos
 - Empty db schema: default credentials "admin / admin"
-- Privilege files
+- Pre-created privilege and tabdata files
 - Script for settings permissions
 - Edit Corebos configuration file: `config.inc.php` (template)
 - PHP configuration from documentation with these exceptions:
