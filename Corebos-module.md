@@ -24,7 +24,7 @@
 
 # Backup
 
-- Storage folder should be inside the backup, move it under `/var/lib/nethserver/` or add it to the backup
+- Whole application folder to prevent modification in case of restore
 
 # External resources
 
