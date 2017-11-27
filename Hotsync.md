@@ -1,0 +1,1 @@
+The hostync module tries to minimize the downtime of a server in case of failure.
