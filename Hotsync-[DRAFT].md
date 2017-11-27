@@ -94,6 +94,8 @@ To put again in production original server, configure it as SPARE, sync it, swit
 
 - allow change of sync time
 - sync of KVM virtual machines
+  - [virt-backup.pl](http://repo.firewall-services.com/misc/virt/virt-backup.pl)?
+- mysql replication?
 - missing update from 6 to 7
 - better alarms and monitoring
 - try lsync
