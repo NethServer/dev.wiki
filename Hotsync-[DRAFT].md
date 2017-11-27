@@ -13,14 +13,14 @@ Terminology:
 SERVER is the production system
 SPARE is the spare server
 
-1 SPARE is switched on, with an IP address different than SERVER
-2 every N minutes, SERVER makes a backup on SPARE
-3 An alert is generated in case of error
+1. SPARE is switched on, with an IP address different than SERVER
+2. every N minutes, SERVER makes a backup on SPARE
+3. An alert is generated in case of error
 
 How to activate a SPARE
 
-1 switch off SERVER if it's on
-2 login to SPARE and launch the activation command
+1. switch off SERVER if it's on
+2. login to SPARE and launch the activation command
 
 The activation command
 - launch yum install and yum update
