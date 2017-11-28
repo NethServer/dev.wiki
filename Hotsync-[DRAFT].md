@@ -92,6 +92,7 @@ To put again in production original server, configure it as SLAVE, sync it, swit
 
 ## TODO
 
+- PostgreSQL
 - allow change of sync time
 - sync of KVM virtual machines
   - [virt-backup.pl](http://repo.firewall-services.com/misc/virt/virt-backup.pl)?
