@@ -49,7 +49,7 @@ Setup 10.0.0.2 as SLAVE, using 222 as ssh port
 
 ```
  [root@server]# config setprop hotsync RemoteHost 10.0.0.2
- [root@server]# config setprop hotsync RemoteSSHPort 22
+ [root@server]# config setprop hotsync RemoteSSHPort 222
  [root@server]# config setprop hotsync role master
  [root@server]# signal-event nethserver-hotsync-update
 ```
