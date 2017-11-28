@@ -10,17 +10,17 @@ Using hotsync, time 1 and 3 are 0, 2 is 5 minutes (time to activate spare server
 
 Terminology:
 
-SERVER is the production system
-SPARE is the spare server
+MASTER is the production system
+SLAVE is the spare server
 
-1. SPARE is switched on, with an IP address different than SERVER
-2. every N minutes, SERVER makes a backup on SPARE
+1. SLAVE is switched on, with an IP address different than MASTER
+2. every N minutes, MASTER makes a backup on SLAVE
 3. An alert is generated in case of error
 
-How to activate a SPARE
+How to activate a SLAVE
 
-1. switch off SERVER if it's on
-2. login to SPARE and launch the activation command
+1. switch off MASTER if it's on
+2. login to SLAVE and launch the activation command
 
 The activation command
 - launch yum install and yum update
@@ -29,23 +29,23 @@ The activation command
 
 ## Current implementation components
 ### hotsync-setup
-- configure ssh passwordless access from SERVER to SPARE
+- configure ssh passwordless access from MASTER to SLAVE
 
 ### hotsync
 - is a shell script that is launched by cron every 15 minutes
 - uses a lockfile to ensure that only one instance at time is executed
 - creates a list of file to include and exclude from rsync (using backup-data configuration and hotsync own logic)
-- launch backup on SERVER
-- launch an rsync that copy listed files from SERVER to SPARE
+- launch backup on MASTER
+- launch an rsync that copy listed files from MASTER to SLAVE
 
 ### hotsync-spare-packages
-- executed on SPARE, extract from SERVER configuration backup the list of packages to install and install them
+- executed on SLAVE, extract from MASTER configuration backup the list of packages to install and install them
 
 
 
 ## Current implementation configuration
 
-Setup 10.0.0.2 as SPARE, using 222 as ssh port
+Setup 10.0.0.2 as SLAVE, using 222 as ssh port
 
 ```
  [root@server]# config setprop hotsync RemoteHost 10.0.0.2
@@ -60,7 +60,7 @@ Exchange ssh keys
  [root@server]# hotsync-setup
 ```
 
-Set role as "spare" on SPARE
+Set role as "spare" on SLAVE
 ``` 
  [root@spare]# config setprop hotsync role spare
  [root@spare]# signal-event nethserver-hotsync-update
@@ -79,16 +79,16 @@ If mysql is installed, it will be synced by default. To disable mysql syncing
 
 
 ## Restore
-To put in SPARE in production
-- switch off SERVER
+To put in SLAVE in production
+- switch off MASTER
 - from NethGUI, restore configuration backup (data are already synced)
 
-Manual operation needed to put SPARE in production:
+Manual operation needed to put SLAVE in production:
 - connect modem to spare
 - connect backup HD to spare
 - connect router
 
-To put again in production original server, configure it as SPARE, sync it, switch off current SERVER and restore configuration backup.
+To put again in production original server, configure it as SLAVE, sync it, switch off current MASTER and restore configuration backup.
 
 ## TODO
 
@@ -99,7 +99,7 @@ To put again in production original server, configure it as SPARE, sync it, swit
 - 
 - alarms and monitoring
 - try lsync, rsyncd, nbd
-- try to invert logic: SPARE connect to SERVER instead of SERVER connect to SPARE
+- try to invert logic: SLAVE connect to MASTER instead of MASTER connect to SLAVE
 
 ## Application to sync
 
