@@ -96,9 +96,10 @@ To put again in production original server, configure it as SPARE, sync it, swit
 - sync of KVM virtual machines
   - [virt-backup.pl](http://repo.firewall-services.com/misc/virt/virt-backup.pl)?
 - mysql replication?
-- missing update from 6 to 7
-- better alarms and monitoring
-- try lsync
+- 
+- alarms and monitoring
+- try lsync, rsyncd, nbd
+- try to invert logic: SPARE connect to SERVER instead of SERVER connect to SPARE
 
 ## Application to sync
 
