@@ -103,13 +103,16 @@ To put again in production original server, configure it as SPARE, sync it, swit
 ## Application to sync
 
 List of all application in NethServer. Many of them should just work, but maybe a few need some work
+
 - nethserver-backup-config
 - nethserver-backup-data
 - nethserver-base
 - nethserver-cgp
+- nethserver-cockpit
 - nethserver-collectd
+- nethserver-createiso
 - nethserver-cups
-- nethserver-dc 
+- nethserver-dc
 - nethserver-diagtools
 - nethserver-firewall-base
 - nethserver-getmail
@@ -124,12 +127,14 @@ List of all application in NethServer. Many of them should just work, but maybe 
 - nethserver-nut
 - nethserver-phonehome
 - nethserver-php
+- nethserver-release
 - nethserver-smartd
 - nethserver-squidguard
 - nethserver-vsftpd
 - nethserver-webtop5
 - nethserver-c-icap
 - nethserver-dnsmasq
+- nethserver-don-debuginfo
 - nethserver-ejabberd
 - nethserver-evebox
 - nethserver-freepbx
@@ -178,4 +183,10 @@ List of all application in NethServer. Many of them should just work, but maybe 
 - nethserver-roundcubemail
 - nethserver-samba-audit
 - nethserver-virtualhosts
+- webtop5-core
+- webtop5-libs
+- webtop5-zpush
+- letsencrypt.sh
 - nethserver-avahi
+- nethserver-don
+- nethserver-nethforge-release
