@@ -23,7 +23,7 @@ How to activate a SLAVE
 2. login to SLAVE and launch the activation command
 
 The activation command
-- launch yum install and yum update
+- ~~launch yum install and yum update~~
 - chk import mysql/postgres/ldap
 - launch an event that expand all templates and reboot
 
@@ -96,10 +96,10 @@ To put again in production original server, configure it as SLAVE, sync it, swit
 - sync of KVM virtual machines
   - [virt-backup.pl](http://repo.firewall-services.com/misc/virt/virt-backup.pl)?
 - mysql replication?
-- 
 - alarms and monitoring
 - try lsync, rsyncd, nbd
 - try to invert logic: SLAVE connect to MASTER instead of MASTER connect to SLAVE
+- add pluggable scripts
 
 ## Application to sync
 
