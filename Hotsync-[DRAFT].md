@@ -1,12 +1,12 @@
 NethServer hotsync aims to reduce downtime in case of failure.
-Normally, when an hardware damage occurs, time needed to restore service is:
+Normally, when a hardware damage occurs, the time needed to restore service is:
 
 1. Fix/buy another server: from 4h to 2 days
 2. Install OS: 30 minutes
 3. Restore backup: from 10 minutes to 8 hours
 
-In summary, users are able to start working again with data from tha night before failure after few hours/days.
-Using hotsync, time 1 and 3 are 0, 2 is 5 minutes (time to activate spare server). Users are able to start working again in few minutes, using data from few minutes before
+In summary, users are able to start working again with data from the night before failure after a few hours/days.
+Using hotsync, time 1 and 3 are 0, 2 is 5 minutes (time to activate spare server). Users are able to start working again in few minutes, using data from a few minutes before the crash.
 
 Terminology:
 
@@ -25,7 +25,7 @@ How to activate a SLAVE
 The activation command
 - ~~launch yum install and yum update~~
 - chk import mysql/postgres/ldap
-- launch an event that expand all templates and reboot
+- launch an event that expands all templates and reboot
 
 ## Current implementation components
 ### hotsync-setup
@@ -33,7 +33,7 @@ The activation command
 
 ### hotsync
 - is a shell script that is launched by cron every 15 minutes
-- uses a lockfile to ensure that only one instance at time is executed
+- uses a lockfile to ensure that only one instance at a time is executed
 - creates a list of file to include and exclude from rsync (using backup-data configuration and hotsync own logic)
 - launch backup on MASTER
 - launch an rsync that copy listed files from MASTER to SLAVE
@@ -67,7 +67,7 @@ Set role as "spare" on SLAVE
 
 ```
 
-If mysql is installed, it will be synced by default. To disable mysql syncing
+If mysql is installed, it will be synced by default. To disable mysql sync
 ```
  [root@server]# config setprop hotsync mysql disabled
  [root@server]# signal-event nethserver-hotsync-update
