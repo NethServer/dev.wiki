@@ -92,7 +92,9 @@ To put again in production original server, configure it as SLAVE, sync it, swit
 
 ## TODO
 
-- PostgreSQL
+- ~~PostgreSQL~~ nethserver-postgresql and nethserver-postgresql94 doesn't have a backup, but application that uses pgsql have it. 
+  - nethserver-webtop
+  - nethserver-mattermost
 - allow change of sync time
 - sync of KVM virtual machines
   - [virt-backup.pl](http://repo.firewall-services.com/misc/virt/virt-backup.pl)?
