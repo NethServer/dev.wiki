@@ -95,12 +95,14 @@ To put again in production original server, configure it as SLAVE, sync it, swit
 - ~~PostgreSQL~~ nethserver-postgresql and nethserver-postgresql94 doesn't have a backup, but application that uses pgsql have it. 
   - nethserver-webtop
   - nethserver-mattermost
-- allow change of sync time
+- ~~allow change of sync time~~ useless
 - sync of KVM virtual machines
   - [virt-backup.pl](http://repo.firewall-services.com/misc/virt/virt-backup.pl)?
-- mysql replication?
+- ~~mysql replication~~ you can disable mysql sync and configure replication manually
 - alarms and monitoring
-- try lsync, rsyncd, nbd
+- ~~try lsync~~ tried in firewall HA, it isn't reliable
+- try rsyncd
+- ~~try nbd~~ nbd seems to be unadaptable in this scenario
 - try to invert logic: SLAVE connect to MASTER instead of MASTER connect to SLAVE
 - add pluggable scripts
 
