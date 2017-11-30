@@ -45,7 +45,7 @@ The activation command
 
 ## Current implementation configuration
 
-Setup 10.0.0.2 as SLAVE. In this example, port 222 is used as ssh port. Default is 22 and if your ssh port is 22, you can skip `config setprop hotsync RemoteSSHPort 222` setprop
+Setup 10.0.0.2 as SLAVE. In this example, port 222 is used as ssh port. Default is 22 and if your ssh port is 22, you can skip `config setprop hotsync RemoteSSHPort 222` command
 
 ```
  [root@server]# config setprop hotsync RemoteHost 10.0.0.2
