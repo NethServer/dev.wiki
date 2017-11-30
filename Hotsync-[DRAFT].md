@@ -101,7 +101,7 @@ To put again in production original server, configure it as SLAVE, sync it, swit
 - ~~mysql replication~~ you can disable mysql sync and configure replication manually
 - alarms and monitoring
 - ~~try lsync~~ tried in firewall HA, it isn't reliable
-- try rsyncd
+- ~~try rsyncd~~ weak authentication, no encryption (see man rsyncd.conf). Since we are moving sensitive data, this is not acceptable
 - ~~try nbd~~ nbd seems to be unadaptable in this scenario
 - try to invert logic: SLAVE connect to MASTER instead of MASTER connect to SLAVE
 - add pluggable scripts
