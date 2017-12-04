@@ -117,27 +117,24 @@ List of all application in NethServer. Many of them should just work, but maybe 
 - nethserver-collectd: sync /var/lib/collected?
 - nethserver-cups
 - nethserver-dc
-- nethserver-getmail
+- nethserver-getmail: sync download status?
 - nethserver-letsencrypt
 - nethserver-nextcloud
-- nethserver-squidguard
+- nethserver-squidguard: sync downloaded blacklists?
 - nethserver-webtop5: sync z-push state?
-- nethserver-dnsmasq
+- nethserver-dnsmasq: sync dhcp leases?
 - nethserver-evebox: dump evebox db?
 - nethserver-freepbx
 - nethserver-libvirt
 - nethserver-mysql
 - nethserver-ntopng: sync ntopng data?
-- nethserver-ntp
 - nethserver-postgresql: sync dumps
 - nethserver-pulledpork: sync downloaded rules?
-- nethserver-samba
 - nethserver-sssd
 - nethserver-antivirus: sync downloaded rules?
 - nethserver-directory
 - nethserver-ibays
 - nethserver-mail-server
 - nethserver-ndpi
-- nethserver-phonebook-mysql
 - nethserver-samba-audit: sync log file?
 
