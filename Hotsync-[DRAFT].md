@@ -114,54 +114,30 @@ List of all application in NethServer. Many of them should just work, but maybe 
 - nethserver-backup-config
 - nethserver-backup-data
 - nethserver-base
-- nethserver-collectd
+- nethserver-collectd: sync /var/lib/collected?
 - nethserver-cups
 - nethserver-dc
-- nethserver-firewall-base
 - nethserver-getmail
-- nethserver-hosts
 - nethserver-letsencrypt
-- nethserver-lightsquid
-- nethserver-lsm
-- nethserver-net-snmp
 - nethserver-nextcloud
-- nethserver-nut
 - nethserver-squidguard
-- nethserver-vsftpd
-- nethserver-webtop5
+- nethserver-webtop5: sync z-push state?
 - nethserver-dnsmasq
-- nethserver-ejabberd
-- nethserver-evebox
+- nethserver-evebox: dump evebox db?
 - nethserver-freepbx
-- nethserver-ipsec-tunnels
-- nethserver-janus
 - nethserver-libvirt
 - nethserver-mysql
-- nethserver-ntopng
+- nethserver-ntopng: sync ntopng data?
 - nethserver-ntp
-- nethserver-openvpn
-- nethserver-p3scan
-- nethserver-postgresql
-- nethserver-pulledpork
-- nethserver-restore-data
+- nethserver-postgresql: sync dumps
+- nethserver-pulledpork: sync downloaded rules?
 - nethserver-samba
-- nethserver-spamd
-- nethserver-squidclamav
 - nethserver-sssd
-- nethserver-suricata
-- nethserver-unbound
-- nethserver-unixODBC
-- nethserver-antivirus
+- nethserver-antivirus: sync downloaded rules?
 - nethserver-directory
-- nethserver-hylafax
-- nethserver-iaxmodem
 - nethserver-ibays
-- nethserver-mail-common
-- nethserver-mail-filter
 - nethserver-mail-server
-- nethserver-mail-smarthost
 - nethserver-ndpi
 - nethserver-phonebook-mysql
-- nethserver-rh-php56-php-fpm
-- nethserver-samba-audit
+- nethserver-samba-audit: sync log file?
 
