@@ -188,7 +188,7 @@ List of all application in NethServer. Many of them should just work, but maybe 
 - nethserver-virtualhosts
 - ~~webtop5-core~~
 - ~~webtop5-libs~~
-- ~~webtop5-zpush
+- ~~webtop5-zpush~~
 - ~~nethserver-avahi~~
 - ~~nethserver-don~~
 - ~~nethserver-nethforge-release~~
