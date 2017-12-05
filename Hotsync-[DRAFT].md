@@ -80,8 +80,8 @@ If mysql is installed, it will be synced by default. To disable mysql sync
 
 ## Restore
 To put in SLAVE in production
-- switch off MASTER
-- from NethGUI, restore configuration backup (data are already synced)
+- [ ] switch off MASTER
+- [] from NethGUI, restore configuration backup (data are already synced)
 
 Manual operation needed to put SLAVE in production:
 - connect modem to spare
@@ -92,6 +92,7 @@ To put again in production original server, configure it as SLAVE, sync it, swit
 
 ## TODO
 
+- save lastsync timestamp to view in web gui
 - ~~PostgreSQL~~ nethserver-postgresql and nethserver-postgresql94 doesn't have a backup, but application that uses pgsql have it. 
   - nethserver-webtop 
   - nethserver-mattermost **DONE** https://github.com/Stell0/nethserver-hotsync/tree/pgsql
