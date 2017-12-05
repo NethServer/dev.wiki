@@ -111,15 +111,15 @@ To put again in production original server, configure it as SLAVE, sync it, swit
 
 List of all application in NethServer. Many of them should just work, but maybe a few need some work
 
-- nethserver-collectd: sync /var/lib/collected?
-- nethserver-cups
-- nethserver-dc
-- nethserver-getmail: sync download status?
-- nethserver-letsencrypt
-- nethserver-nextcloud
-- nethserver-squidguard: sync downloaded blacklists?
-- nethserver-webtop5: sync z-push state?
-- nethserver-dnsmasq: sync dhcp leases?
+- ~~nethserver-collectd: sync /var/lib/collected?~~
+- ~~nethserver-cups~~
+- nethserver-dc (to be analized)
+- nethserver-getmail: sync download status ? (intermediate lock files)
+- ~~nethserver-letsencrypt~~
+- ~~nethserver-nextcloud~~
+- nethserver-squidguard: sync downloaded blacklists? (save /var/squidGuard)
+- nethserver-webtop5: sync z-push state? (save zpush status)
+- nethserver-dnsmasq: sync dhcp leases? (save lease file)
 - nethserver-evebox: dump evebox db?
 - nethserver-freepbx
 - nethserver-libvirt
