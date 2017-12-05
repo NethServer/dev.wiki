@@ -120,18 +120,17 @@ List of all application in NethServer. Many of them should just work, but maybe 
 - nethserver-squidguard: sync downloaded blacklists? (save /var/squidGuard)
 - nethserver-webtop5: sync z-push state? (save zpush status)
 - nethserver-dnsmasq: sync dhcp leases? (save lease file)
-- nethserver-evebox: dump evebox db?
-- nethserver-freepbx
+- nethserver-evebox: dump evebox db? (add to backup data (sqlite ?))
+- nethserver-freepbx (config mysql and sqlite)
 - nethserver-libvirt
 - nethserver-mysql
-- nethserver-ntopng: sync ntopng data?
+- nethserver-ntopng: sync ntopng data? (no backup)
 - nethserver-postgresql: sync dumps
-- nethserver-pulledpork: sync downloaded rules?
-- nethserver-sssd
-- nethserver-antivirus: sync downloaded rules?
-- nethserver-directory
-- nethserver-ibays
-- nethserver-mail-server
-- nethserver-ndpi
-- nethserver-samba-audit: sync log file?
+- nethserver-pulledpork: sync downloaded rules? (/etc/suricata/rules)
+- nethserver-sssd (???)
+- nethserver-antivirus: sync downloaded rules? (/var/lib/clamav)
+- ~~nethserver-directory~~
+- ~~nethserver-ibays~~
+- ~~nethserver-mail-server~~
+- nethserver-samba-audit: sync log file? (save /var/log/smbaudit.log)
 
