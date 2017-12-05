@@ -111,9 +111,6 @@ To put again in production original server, configure it as SLAVE, sync it, swit
 
 List of all application in NethServer. Many of them should just work, but maybe a few need some work
 
-- nethserver-backup-config
-- nethserver-backup-data
-- nethserver-base
 - nethserver-collectd: sync /var/lib/collected?
 - nethserver-cups
 - nethserver-dc
