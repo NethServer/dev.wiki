@@ -81,7 +81,7 @@ If mysql is installed, it will be synced by default. To disable mysql sync
 ## Restore
 To put in SLAVE in production
 - [ ] switch off MASTER
-- [] from NethGUI, restore configuration backup (data are already synced)
+- [ ] from NethGUI, restore configuration backup (data are already synced)
 
 Manual operation needed to put SLAVE in production:
 - connect modem to spare
