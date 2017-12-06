@@ -69,7 +69,7 @@ Set role as "spare" on SLAVE
 
 If mysql is installed, it will be synced by default. To disable mysql sync
 ```
- [root@server]# config setprop hotsync mysql disabled
+ [root@server]# config setprop hotsync databases disabled
  [root@server]# signal-event nethserver-hotsync-update
 ```
 
@@ -94,22 +94,21 @@ To put again in production original server, configure it as SLAVE, sync it, swit
 
 - [ ] save lastsync timestamp to view in web gui
 - [ ] rsyncd no stunnel
-- [ ] plugins
-- [ ] all package list
+- [x] all package list
 - ~~PostgreSQL~~ nethserver-postgresql and nethserver-postgresql94 doesn't have a backup, but application that uses pgsql have it. 
-  - nethserver-webtop 
-  - nethserver-mattermost **DONE** https://github.com/Stell0/nethserver-hotsync/tree/pgsql
+  - [x] nethserver-webtop 
+  - [x] nethserver-mattermost
 
-- ~~allow change of sync time~~ useless
-- sync of KVM virtual machines
+- [ ] ~~allow change of sync time~~ useless
+- [ ] sync of KVM virtual machines
   - [virt-backup.pl](http://repo.firewall-services.com/misc/virt/virt-backup.pl)?
-- ~~mysql replication~~ you can disable mysql sync and configure replication manually
-- alarms and monitoring
-- ~~try lsync~~ tried in firewall HA, it isn't reliable
-- ~~try rsyncd~~ weak authentication, no encryption (see man rsyncd.conf). Since we are moving sensitive data, this is not acceptable
-- ~~try nbd~~ nbd seems to be unadaptable in this scenario
-- try to invert logic: SLAVE connect to MASTER instead of MASTER connect to SLAVE
-- add pluggable scripts **DONE** https://github.com/Stell0/nethserver-hotsync/tree/scripts
+- [ ] ~~mysql replication~~ you can disable mysql sync and configure replication manually
+- [ ] alarms and monitoring
+- [ ] ~~try lsync~~ tried in firewall HA, it isn't reliable
+- [ ] ~~try rsyncd~~ weak authentication, no encryption (see man rsyncd.conf). Since we are moving sensitive data, this is not acceptable
+- [ ] ~~try nbd~~ nbd seems to be unadaptable in this scenario
+- [ ] try to invert logic: SLAVE connect to MASTER instead of MASTER connect to SLAVE
+- [x] add pluggable scripts
 
 ## Application to sync
 
