@@ -116,7 +116,7 @@ List of all application in NethServer. Many of them should just work, but maybe 
 
 - ~~nethserver-collectd: sync /var/lib/collected?~~
 - ~~nethserver-cups~~
-- nethserver-dc (to be analized)
+- ~~nethserver-dc~~ test in depth
 - nethserver-getmail: sync download status ? (intermediate lock files)
 - ~~nethserver-letsencrypt~~
 - ~~nethserver-nextcloud~~
@@ -132,7 +132,7 @@ List of all application in NethServer. Many of them should just work, but maybe 
   - [x] nethserver-webtop5
   - [x] nethserver-mattermost
 - nethserver-pulledpork: sync downloaded rules? (/etc/suricata/rules)
-- nethserver-sssd (???)
+- ~~nethserver-sssd~~ 
 - nethserver-antivirus: sync downloaded rules? (/var/lib/clamav)
 - ~~nethserver-directory~~
 - ~~nethserver-ibays~~
