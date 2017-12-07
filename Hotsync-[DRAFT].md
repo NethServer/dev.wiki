@@ -92,7 +92,7 @@ To put again in production original server, configure it as SLAVE, sync it, swit
 
 ## TODO
 
-- [ ] save lastsync timestamp to view in web gui
+- [x] save lastsync timestamp to view in web gui
 - [ ] rsyncd no stunnel
 - [x] all package list
 - ~~PostgreSQL~~ nethserver-postgresql and nethserver-postgresql94 doesn't have a backup, but application that uses pgsql have it. 
