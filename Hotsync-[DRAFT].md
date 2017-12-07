@@ -126,9 +126,11 @@ List of all application in NethServer. Many of them should just work, but maybe 
 - nethserver-evebox: dump evebox db? (add to backup data (sqlite ?))
 - nethserver-freepbx (config mysql and sqlite)
 - nethserver-libvirt
-- nethserver-mysql
+- [x] nethserver-mysql
 - nethserver-ntopng: sync ntopng data? (no backup)
-- nethserver-postgresql: sync dumps
+- [x] nethserver-postgresql Sync applications that uses postgresql:
+  - [x] nethserver-webtop5
+  - [x] nethserver-mattermost
 - nethserver-pulledpork: sync downloaded rules? (/etc/suricata/rules)
 - nethserver-sssd (???)
 - nethserver-antivirus: sync downloaded rules? (/var/lib/clamav)
