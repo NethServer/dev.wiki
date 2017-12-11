@@ -1,23 +1,25 @@
+## Description
+
 NethServer hotsync aims to reduce downtime in case of failure.
 Normally, when a hardware damage occurs, the time needed to restore service is:
 
-1. Fix/buy another server: from 4h to 2 days
-2. Install OS: 30 minutes
-3. Restore backup: from 10 minutes to 8 hours
+1. fix/buy another server: from 4h to 2 days
+2. install OS: 30 minutes
+3. restore backup: from 10 minutes to 8 hours
 
 In summary, users are able to start working again with data from the night before failure after a few hours/days.
 Using hotsync, time 1 and 3 are 0, 2 is 5 minutes (time to activate spare server). Users are able to start working again in few minutes, using data from a few minutes before the crash.
 
-Terminology:
+## Terminology
 
 MASTER is the production system
 SLAVE is the spare server
 
 1. SLAVE is switched on, with an IP address different than MASTER
-2. every N minutes, MASTER makes a backup on SLAVE
+2. Every N minutes, MASTER makes a backup on SLAVE
 3. An alert is generated in case of error
 
-How to activate a SLAVE
+## How to activate a SLAVE
 
 1. switch off MASTER if it's on
 2. login to SLAVE and launch the activation command
@@ -26,6 +28,7 @@ The activation command
 - ~~launch yum install and yum update~~
 - chk import mysql/postgres/ldap
 - launch an event that expands all templates and reboot
+
 
 ## Components
 
@@ -67,6 +70,7 @@ config setprop hotsync SlaveHost <SLAVE_IP>
 signal-event nethserver-hotsync-update
 ```
 The \<PASSWORD\> must to be the same on master and slave.
+
 If mysql is installed, it will be synced by default. To disable mysql sync
 ```
 [root@server]# config setprop hotsync databases disabled
@@ -80,7 +84,7 @@ If mysql is installed, it will be synced by default. To disable mysql sync
 
 
 ## Restore
-To put in SLAVE in production
+To put SLAVE in production
 - [ ] switch off MASTER
 - [ ] from NethGUI, restore configuration backup (data are already synced)
 
@@ -94,7 +98,7 @@ To put again in production original server, configure it as SLAVE, sync it, swit
 ## TODO
 
 - [x] save lastsync timestamp to view in web gui
-- [ ] rsyncd no stunnel
+- [x] rsyncd on stunnel
 - [x] all package list
 - ~~PostgreSQL~~ nethserver-postgresql and nethserver-postgresql94 doesn't have a backup, but application that uses pgsql have it. 
   - [x] nethserver-webtop 
