@@ -27,51 +27,52 @@ The activation command
 - chk import mysql/postgres/ldap
 - launch an event that expands all templates and reboot
 
-## Current implementation components
-### hotsync-setup
-- configure ssh passwordless access from MASTER to SLAVE
+## Components
 
 ### hotsync
 - is a shell script that is launched by cron every 15 minutes
 - uses a lockfile to ensure that only one instance at a time is executed
-- creates a list of file to include and exclude from rsync (using backup-data configuration and hotsync own logic)
+- creates a list of files to be included and another one to be excluded from rsync (using backup-data configuration and hotsync own logic)
 - launch backup on MASTER
-- launch an rsync that copy listed files from MASTER to SLAVE
+- launch an rsync that copy listed files from MASTER to SLAVE in a secure manner using stunnel
 
 ### hotsync-spare-packages
-- executed on SLAVE, extract from MASTER configuration backup the list of packages to install and install them
+- executed on SLAVE, extracts from MASTER configuration backup the list of packages to install and install them
 
-
-
-## Current implementation configuration
-
-Setup 10.0.0.2 as SLAVE. In this example, port 222 is used as ssh port. Default is 22 and if your ssh port is 22, you can skip `config setprop hotsync RemoteSSHPort 222` command
+## Installation
 
 ```
- [root@server]# config setprop hotsync RemoteHost 10.0.0.2
- [root@server]# config setprop hotsync RemoteSSHPort 222
- [root@server]# config setprop hotsync role master
- [root@server]# signal-event nethserver-hotsync-update
+[root@server]# yum install nethserver-hotsync
 ```
 
-Exchange ssh keys
+## Configuration
+
+### Slave configuration
 
 ```
- [root@server]# hotsync-setup
-```
-
-Set role as "spare" on SLAVE
-``` 
- [root@spare]# config setprop hotsync role spare
- [root@spare]# signal-event nethserver-hotsync-update
-
+[root@server]# config setprop rsyncd password <PASSWORD>
+[root@server]# config setprop hotsync role slave
+[root@server]# config setprop hotsync MasterHost <MASTER_IP>
+[root@server]# signal-event nethserver-hotsync-update
 ```
 
 If mysql is installed, it will be synced by default. To disable mysql sync
 ```
- [root@server]# config setprop hotsync databases disabled
- [root@server]# signal-event nethserver-hotsync-update
+[root@server]# config setprop hotsync databases disabled
+[root@server]# signal-event nethserver-hotsync-update
 ```
+
+### Master configuration
+
+```
+config setprop rsyncd password <PASSWORD>
+config setprop hotsync role master
+config setprop hotsync SlaveHost <SLAVE_IP>
+signal-event nethserver-hotsync-update
+```
+
+The <PASSWORD> must to be the same on master and slave.
+
 
 - sync is done every 15 minutes
 - if something fails, root is notified with an email
