@@ -71,7 +71,7 @@ config setprop hotsync SlaveHost <SLAVE_IP>
 signal-event nethserver-hotsync-update
 ```
 
-The <PASSWORD> must to be the same on master and slave.
+The \<PASSWORD\> must to be the same on master and slave.
 
 
 - sync is done every 15 minutes
