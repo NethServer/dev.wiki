@@ -35,6 +35,8 @@ The activation command
 - creates a list of files to be included and another one to be excluded from rsync (using backup-data configuration and hotsync own logic)
 - launch backup on MASTER
 - launch an rsync that copy listed files from MASTER to SLAVE in a secure manner using stunnel
+- if something fails, root is notified with an email
+- you can check files that will be copied on the next sync using command `hotsync --dry-run`
 
 ### hotsync-spare-packages
 - executed on SLAVE, extracts from MASTER configuration backup the list of packages to install and install them
@@ -56,12 +58,6 @@ The activation command
 [root@server]# signal-event nethserver-hotsync-update
 ```
 
-If mysql is installed, it will be synced by default. To disable mysql sync
-```
-[root@server]# config setprop hotsync databases disabled
-[root@server]# signal-event nethserver-hotsync-update
-```
-
 ### Master configuration
 
 ```
@@ -70,13 +66,17 @@ config setprop hotsync role master
 config setprop hotsync SlaveHost <SLAVE_IP>
 signal-event nethserver-hotsync-update
 ```
-
 The \<PASSWORD\> must to be the same on master and slave.
+If mysql is installed, it will be synced by default. To disable mysql sync
+```
+[root@server]# config setprop hotsync databases disabled
+[root@server]# signal-event nethserver-hotsync-update
+```
 
 
-- sync is done every 15 minutes
-- if something fails, root is notified with an email
-- you can check files that will be copied on the next sync using command `hotsync --dry-run`
+
+
+
 
 
 ## Restore
