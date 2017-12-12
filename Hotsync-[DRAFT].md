@@ -48,7 +48,7 @@ The activation command
 
 On both MASTER and SLAVE, install nethserver-hotsync
 ```
-[root@server]# yum install nethserver-hotsync
+# yum install nethserver-hotsync
 ```
 
 ## Configuration
@@ -56,26 +56,26 @@ On both MASTER and SLAVE, install nethserver-hotsync
 ### Slave configuration
 
 ```
-[root@server]# config setprop rsyncd password <PASSWORD>
-[root@server]# config setprop hotsync role slave
-[root@server]# config setprop hotsync MasterHost <MASTER_IP>
-[root@server]# signal-event nethserver-hotsync-update
+[root@slave]# config setprop rsyncd password <PASSWORD>
+[root@slave]# config setprop hotsync role slave
+[root@slave]# config setprop hotsync MasterHost <MASTER_IP>
+[root@slave]# signal-event nethserver-hotsync-update
 ```
 
 ### Master configuration
 
 ```
-config setprop rsyncd password <PASSWORD>
-config setprop hotsync role master
-config setprop hotsync SlaveHost <SLAVE_IP>
-signal-event nethserver-hotsync-update
+[root@master]# config setprop rsyncd password <PASSWORD>
+[root@master]# config setprop hotsync role master
+[root@master]# config setprop hotsync SlaveHost <SLAVE_IP>
+[root@master]# signal-event nethserver-hotsync-update
 ```
 The \<PASSWORD\> must to be the same on master and slave.
 
-If mysql is installed, it will be synced by default. To disable mysql sync
+If mysql or postgresql are installed, they will be synced by default. To disable databases sync
 ```
-[root@server]# config setprop hotsync databases disabled
-[root@server]# signal-event nethserver-hotsync-update
+[root@master]# config setprop hotsync databases disabled
+[root@master]# signal-event nethserver-hotsync-update
 ```
 
 
