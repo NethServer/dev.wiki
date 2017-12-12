@@ -46,6 +46,7 @@ The activation command
 
 ## Installation
 
+On both MASTER and SLAVE, install nethserver-hotsync
 ```
 [root@server]# yum install nethserver-hotsync
 ```
