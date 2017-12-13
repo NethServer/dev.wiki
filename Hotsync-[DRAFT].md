@@ -99,7 +99,6 @@ To put again in production original server, configure it as SLAVE, sync it, swit
 ## TODO
 
 - [x] save lastsync timestamp to view in web gui
-- [x] rsyncd on stunnel
 - [x] all package list
 - ~~PostgreSQL~~ nethserver-postgresql and nethserver-postgresql94 doesn't have a backup, but application that uses pgsql have it. 
   - [x] nethserver-webtop 
@@ -111,9 +110,9 @@ To put again in production original server, configure it as SLAVE, sync it, swit
 - [ ] ~~mysql replication~~ you can disable mysql sync and configure replication manually
 - [ ] alarms and monitoring
 - [ ] ~~try lsync~~ tried in firewall HA, it isn't reliable
-- [ ] ~~try rsyncd~~ weak authentication, no encryption (see man rsyncd.conf). Since we are moving sensitive data, this is not acceptable
+- [x] rsyncd+stunnel instead of ssh
 - [ ] ~~try nbd~~ nbd seems to be unadaptable in this scenario
-- [ ] try to invert logic: SLAVE connect to MASTER instead of MASTER connect to SLAVE
+- [ ] ~~try to invert logic: SLAVE connect to MASTER instead of MASTER connect to SLAVE~~
 - [x] add pluggable scripts
 
 ## Application to sync
