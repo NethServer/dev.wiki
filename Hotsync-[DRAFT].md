@@ -32,7 +32,7 @@ The activation command
 
 ## Components
 
-### hotsync
+### 1. hotsync
 - is a shell script that is launched by cron every 15 minutes
 - uses a lockfile to ensure that only one instance at a time is executed
 - creates a list of files to be included and another one to be excluded from rsync (using backup-data configuration and hotsync own logic)
@@ -41,8 +41,20 @@ The activation command
 - if something fails, root is notified with an email
 - you can check files that will be copied on the next sync using command `hotsync --dry-run`
 
-### hotsync-spare-packages
+### 2. hotsync-spare-packages
 - executed on SLAVE, extracts from MASTER configuration backup the list of packages to install and install them
+
+### 3. plugins
+
+It is possible to customize hotsync adding all kind of data through the use of *plugins*.
+The directory of plugins is /etc/hotsync.d.
+Executable files in this directory, are executed before the sync.
+
+*INCLUDE_FILE* and *EXCLUDE_FILE* are the files that contain the list of files to
+include and to exclude to/from hotsync. Those two variables are passed as arguments
+to the scripts of this directory when they are executed.
+
+If you want to add files to the sync, append them to the INCLUDE_FILE. Append them to EXCLUDE_FILE to remove from the sync.
 
 ## Installation
 
