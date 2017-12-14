@@ -126,6 +126,7 @@ To put again in production original server, configure it as SLAVE, sync it, swit
 - [ ] ~~try nbd~~ nbd seems to be unadaptable in this scenario
 - [ ] ~~try to invert logic: SLAVE connect to MASTER instead of MASTER connect to SLAVE~~
 - [x] add pluggable scripts
+- [ ] check if https://github.com/NethServer/nethserver-hotsync/blob/master/root/etc/e-smith/events/actions/nethserver-hotsync-load-mysql-tables is still useful and refactor
 
 ## Application to sync
 
