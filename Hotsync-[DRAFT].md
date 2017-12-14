@@ -1,3 +1,8 @@
+## Problems
+
+1. uno
+2. due
+
 ## Description
 
 NethServer hotsync aims to reduce downtime in case of failure.
