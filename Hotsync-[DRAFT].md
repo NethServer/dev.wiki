@@ -5,7 +5,7 @@
 delete_in_dir(var/lib/nethserver)
 IO error encountered -- skipping file deletion
 ```
-2. due
+2. 2. [ ] nethserver-dnsmasq: sincronizzare /var/lib/nethserver/dnsmasq/dnsmasq.lease ?
 
 ## Description
 
