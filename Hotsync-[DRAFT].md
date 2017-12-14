@@ -1,6 +1,10 @@
 ## Problems
 
-1. IO error
+1. IO errors
+```
+delete_in_dir(var/lib/nethserver)
+IO error encountered -- skipping file deletion
+```
 2. due
 
 ## Description
