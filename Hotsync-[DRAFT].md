@@ -1,6 +1,6 @@
-## Testing packages
+## Packages to sync
 
-[Here](https://github.com/NethServer/dev/wiki/Hotsync-packages-testing) is a list of packages in testing/tested.
+[Here](https://github.com/NethServer/dev/wiki/Packages-to-sync) is a list of packages in testing/tested.
 
 ## Current problems
 
@@ -137,32 +137,4 @@ To put again in production original server, configure it as SLAVE, sync it, swit
 - [x] add pluggable scripts
 - [ ] check if https://github.com/NethServer/nethserver-hotsync/blob/master/root/etc/e-smith/events/actions/nethserver-hotsync-load-mysql-tables is still useful and refactor
 
-## Application to sync
-
-List of all application in NethServer. Many of them should just work, but maybe a few need some work
-
-- ~~nethserver-collectd: sync /var/lib/collected?~~
-- ~~nethserver-cups~~
-- ~~nethserver-dc~~ test in depth
-- nethserver-getmail: sync download status ? (intermediate lock files)
-- ~~nethserver-letsencrypt~~
-- ~~nethserver-nextcloud~~
-- nethserver-squidguard: sync downloaded blacklists? (save /var/squidGuard)
-- nethserver-webtop5: sync z-push state? (save zpush status)
-- nethserver-dnsmasq: sync dhcp leases? (save lease file)
-- nethserver-evebox: dump evebox db? (add to backup data (sqlite ?))
-- nethserver-freepbx (config mysql and sqlite)
-- nethserver-libvirt
-- [x] nethserver-mysql
-- nethserver-ntopng: sync ntopng data? (no backup)
-- [x] nethserver-postgresql Sync applications that uses postgresql:
-  - [x] nethserver-webtop5
-  - [x] nethserver-mattermost
-- nethserver-pulledpork: sync downloaded rules? (/etc/suricata/rules)
-- ~~nethserver-sssd~~ 
-- nethserver-antivirus: sync downloaded rules? (/var/lib/clamav)
-- ~~nethserver-directory~~
-- ~~nethserver-ibays~~
-- ~~nethserver-mail-server~~
-- nethserver-samba-audit: sync log file? (save /var/log/smbaudit.log)
 
