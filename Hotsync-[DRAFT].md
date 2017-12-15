@@ -1,6 +1,6 @@
 ## Testing packages
 
-Here is a list of packages in testing/tested
+[Here](https://github.com/NethServer/dev/wiki/Hotsync-packages-testing) is a list of packages in testing/tested.
 
 ## Current problems
 
