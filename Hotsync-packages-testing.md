@@ -1,0 +1,2 @@
+- [x] nethserver-nextcloud
+- [ ] nethserver-dnsmasq
