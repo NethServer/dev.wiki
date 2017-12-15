@@ -29,15 +29,6 @@ SLAVE is the spare server
 2. Every N minutes, MASTER makes a backup on SLAVE
 3. An alert is generated in case of error
 
-## How to activate a SLAVE
-
-1. switch off MASTER if it's on
-2. login to SLAVE and launch the activation command
-
-The activation command
-- ~~launch yum install and yum update~~
-- chk import mysql/postgres/ldap
-- launch an event that expands all templates and reboot
 
 
 ## Components
@@ -51,7 +42,7 @@ The activation command
 - if something fails, root is notified with an email
 - you can check files that will be copied on the next sync using command `hotsync --dry-run`
 
-### 2. hotsync-spare-packages
+### 2. hotsync-slave
 - executed on SLAVE, extracts from MASTER configuration backup the list of packages to install and install them
 
 ### 3. plugins
