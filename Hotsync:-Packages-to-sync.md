@@ -15,6 +15,7 @@
 - ~~nethserver-directory~~
 - ~~nethserver-ibays~~
 - ~~nethserver-mail-server~~
+- ~~nethserver-libvirt~~
 
 **Test todo**
 - [ ] nethserver-getmail: sync download status ? (considerate intermediate lock files)
@@ -23,7 +24,6 @@
 - [ ] nethserver-dnsmasq: sync dhcp leases? (save lease file)
 - [ ] nethserver-evebox: dump evebox db? (add to backup data (sqlite ?))
 - [ ] nethserver-freepbx (config mysql and sqlite)
-- [ ] nethserver-libvirt
 - [ ] nethserver-ntopng: sync ntopng data? (no backup)
 - [ ] nethserver-pulledpork: sync downloaded rules? (/etc/suricata/rules)
 - [ ] nethserver-antivirus: sync downloaded rules? (/var/lib/clamav)
