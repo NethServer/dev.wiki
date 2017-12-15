@@ -1,6 +1,6 @@
 ## Packages to sync
 
-[Here](https://github.com/NethServer/dev/wiki/Packages-to-sync) is a list of packages in testing/tested.
+[Here](https://github.com/NethServer/dev/wiki/Hotsync:-Packages-to-sync) is a list of packages in testing/tested.
 
 ## Current problems
 
