@@ -1,6 +1,6 @@
-## Testing packages
+## Testing packages hotsynched
 
-Here is a list of packages in testing/tested.
+Here is a list of packages in testing/tested with hotsync
 
 ## Current problems
 
