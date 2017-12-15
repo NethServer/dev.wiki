@@ -5,10 +5,8 @@
 delete_in_dir(var/lib/nethserver)
 IO error encountered -- skipping file deletion
 ```
-
 - [ ] nethserver-dnsmasq: sync /var/lib/nethserver/dnsmasq/dnsmasq.lease ?
 
-- [ ] various FAILS on restore
 
 ## Description
 
@@ -108,10 +106,14 @@ If mysql or postgresql are installed, they will be synced by default. To disable
 
 
 
-## Restore
-To put SLAVE in production
+## Restore: put SLAVE in production
+
 - [ ] switch off MASTER
-- [ ] from NethGUI, restore configuration backup (data are already synced)
+- [ ] from bash execute:
+```
+# hotsync-slave
+```
+- [ ] from NethGUI restore the configuration backup (data are already synced)
 
 Manual operation needed to put SLAVE in production:
 - connect modem to spare
