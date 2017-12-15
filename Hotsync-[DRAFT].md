@@ -1,6 +1,6 @@
 ## Problems
 
-- [ ] IO errors
+- [x] IO errors
 ```
 delete_in_dir(var/lib/nethserver)
 IO error encountered -- skipping file deletion
