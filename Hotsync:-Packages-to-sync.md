@@ -5,7 +5,7 @@
 - [x] nethserver-webtop5
 - [x] nethserver-mattermost
 - [x] nethserver-webtop5
-    z-push state not synced
+    - z-push state not synced
 
 **Not considered**
 - ~~nethserver-collectd: sync /var/lib/collected~~
