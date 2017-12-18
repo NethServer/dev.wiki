@@ -4,6 +4,8 @@
 - [x] nethserver-postgresql Sync applications that uses postgresql:
 - [x] nethserver-webtop5
 - [x] nethserver-mattermost
+- [x] nethserver-webtop5
+    z-push state not synced
 
 **Not considered**
 - ~~nethserver-collectd: sync /var/lib/collected~~
@@ -20,7 +22,6 @@
 **Test todo**
 - [ ] nethserver-getmail: sync download status ? (considerate intermediate lock files)
 - [ ] nethserver-squidguard: sync downloaded blacklists? (save /var/squidGuard)
-- [ ] nethserver-webtop5: sync z-push state? (save zpush status)
 - [ ] nethserver-dnsmasq: sync dhcp leases? (save lease file)
 - [ ] nethserver-evebox: dump evebox db? (add to backup data (sqlite ?))
 - [ ] nethserver-freepbx (config mysql and sqlite)
