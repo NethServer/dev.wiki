@@ -28,8 +28,8 @@
 
 **Test todo**
 
-- [ ] nethserver-squidguard: sync downloaded blacklists (save /var/squidGuard)
+- [x] nethserver-squidguard: sync downloaded blacklists (save /var/squidGuard)
 - [ ] nethserver-freepbx (config mysql and sqlite)
-- [ ] nethserver-pulledpork: sync downloaded rules (/etc/suricata/rules)
+- [x] nethserver-pulledpork: sync downloaded rules (/etc/suricata/rules)
 - [ ] nethserver-antivirus: sync downloaded rules (/var/lib/clamav)
 - [ ] nethserver-samba-audit: sync log file (save /var/log/smbaudit.log)
