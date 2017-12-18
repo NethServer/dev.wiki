@@ -95,24 +95,6 @@ If mysql or postgresql are installed, they will be synced by default. To disable
 [root@master]# signal-event nethserver-hotsync-update
 ```
 
-## Default synchronized files
-```
-/var/lib/nethserver/backup/backup-config.tar.xz
-/var/lib/nethserver/backup/backup-config.tar.xz-content.md5
-/var/lib/nethserver/backup/backup-config.tar.xz.md5
-/etc/passwd
-/etc/group
-/etc/yum/vars
-/etc/yum.repos.d
-/etc/yum.conf
-```
-
-## Default excluded files
-```
-/var/lib/nethserver/backup/
-/var/lib/nethserver/db/
-```
-
 
 
 
