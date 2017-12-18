@@ -6,6 +6,7 @@
 - [x] nethserver-mattermost
 - [x] nethserver-webtop5
     - z-push state not synced
+- [ ] nethserver-dnsmasq
 
 **Not considered**
 - ~~nethserver-collectd: sync /var/lib/collected~~
@@ -22,7 +23,6 @@
 **Test todo**
 - [ ] nethserver-getmail: sync download status ? (considerate intermediate lock files)
 - [ ] nethserver-squidguard: sync downloaded blacklists? (save /var/squidGuard)
-- [ ] nethserver-dnsmasq: sync dhcp leases? (save lease file)
 - [ ] nethserver-evebox: dump evebox db? (add to backup data (sqlite ?))
 - [ ] nethserver-freepbx (config mysql and sqlite)
 - [ ] nethserver-ntopng: sync ntopng data? (no backup)
