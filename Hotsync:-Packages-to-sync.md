@@ -21,11 +21,12 @@
 - ~~nethserver-libvirt~~
 
 **Test todo**
-- [ ] nethserver-getmail: sync download status ? (considerate intermediate lock files)
+
 - [ ] nethserver-squidguard: sync downloaded blacklists? (save /var/squidGuard)
-- [ ] nethserver-evebox: dump evebox db? (add to backup data (sqlite ?))
 - [ ] nethserver-freepbx (config mysql and sqlite)
 - [ ] nethserver-ntopng: sync ntopng data? (no backup)
 - [ ] nethserver-pulledpork: sync downloaded rules? (/etc/suricata/rules)
 - [ ] nethserver-antivirus: sync downloaded rules? (/var/lib/clamav)
 - [ ] nethserver-samba-audit: sync log file? (save /var/log/smbaudit.log)
+- ~~[ ] nethserver-evebox: dump evebox db? (add to backup data (sqlite ?))~~ not supported
+- ~~[ ] nethserver-getmail: sync download status ? (considerate intermediate lock files): (not supported) backup of /var/lib/getmail ?~~
