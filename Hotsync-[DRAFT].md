@@ -2,15 +2,6 @@
 
 [Here](https://github.com/NethServer/dev/wiki/Hotsync:-Packages-to-sync) is a list of packages in testing/tested.
 
-## Current problems
-
-- [x] IO errors
-```
-delete_in_dir(var/lib/nethserver)
-IO error encountered -- skipping file deletion
-```
-- [ ] nethserver-dnsmasq: sync /var/lib/nethserver/dnsmasq/dnsmasq.lease ?
-
 
 ## Description
 
