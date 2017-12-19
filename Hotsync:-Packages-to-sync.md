@@ -7,6 +7,10 @@
 - [x] nethserver-webtop5
     - z-push state not synced
 - [ ] nethserver-dnsmasq
+- [x] nethserver-squidguard: sync downloaded blacklists (save /var/squidGuard)
+- [x] nethserver-pulledpork: sync downloaded rules (/etc/suricata/rules)
+- [ ] nethserver-antivirus: sync downloaded rules (/var/lib/clamav)
+- [ ] nethserver-samba-audit: sync log file (save /var/log/smbaudit.log)
 
 **Not considered**
 - ~~nethserver-collectd: sync /var/lib/collected~~
@@ -28,8 +32,5 @@
 
 **Test todo**
 
-- [x] nethserver-squidguard: sync downloaded blacklists (save /var/squidGuard)
+
 - [ ] nethserver-freepbx (config mysql and sqlite)
-- [x] nethserver-pulledpork: sync downloaded rules (/etc/suricata/rules)
-- [ ] nethserver-antivirus: sync downloaded rules (/var/lib/clamav)
-- [ ] nethserver-samba-audit: sync log file (save /var/log/smbaudit.log)
