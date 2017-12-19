@@ -11,6 +11,7 @@
 - [x] nethserver-pulledpork: sync downloaded rules (/etc/suricata/rules)
 - [ ] nethserver-antivirus: sync downloaded rules (/var/lib/clamav)
 - [ ] nethserver-samba-audit: sync log file (save /var/log/smbaudit.log)
+- [ ] nethserver-freepbx (Requires nethserver-freepbx > 14.0.3, because backup restore was broken)
 
 **Not considered**
 - ~~nethserver-collectd: sync /var/lib/collected~~
@@ -28,9 +29,3 @@
 - ~~nethserver-evebox~~ (add backup first)
 - ~~nethserver-getmail~~ (add backup of /var/lib/getmail)
 - ~~nethserver-ntopng~~
-
-
-**Test todo**
-
-
-- [ ] nethserver-freepbx (config mysql and sqlite)
