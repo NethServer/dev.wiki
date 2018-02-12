@@ -5,6 +5,7 @@ Does we need to change our defaults or simply add a new checkbox to enforce foll
 ## Apache
 
 References:
+
 https://community.nethserver.org/t/template-etc-httpd-conf-d-ssl-conf/8778/14?u=giacomo
 
 
