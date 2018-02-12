@@ -4,11 +4,13 @@ Does we need to change our defaults or simply add a new checkbox to enforce foll
 
 ## Apache
 
-Disable SSLv2 and improve ciphers.
+Disable SSLv2, SSLv3 and improve ciphers.
+
+We currently don't have a page inside the Server Manager to expose such configuration.
 
 References:
-https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/security_guide/sec-hardening_tls_configuration
-https://community.nethserver.org/t/template-etc-httpd-conf-d-ssl-conf/8778/14?u=giacomo
+- https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/security_guide/sec-hardening_tls_configuration
+- https://community.nethserver.org/t/template-etc-httpd-conf-d-ssl-conf/8778/14?u=giacomo
 
 
 ## Postfix: remove Gmail red paddlock
