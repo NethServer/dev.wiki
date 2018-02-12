@@ -1,12 +1,17 @@
 With new [GDPR](https://www.eugdpr.org/) rules, users are requesting safer configuration for mail servers. 
 
-Does we need to change our defaults or simply add a new checkbox to enforce following options?
+Do we need to change our defaults or simply add a new checkbox to enforce following options?
 
 ## Apache
 
 Disable SSLv2, SSLv3 and improve ciphers.
 
 We currently don't have a page inside the Server Manager to expose such configuration.
+
+Some other open questions:
+
+- Does this configuration should be applied to all virtual hosts? And what about the default one?
+- Should httpd-admin always have a more stricter SSL configuration?
 
 References:
 - https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/security_guide/sec-hardening_tls_configuration
