@@ -2,7 +2,13 @@ With new [GDPR](https://www.eugdpr.org/) rules, users are requesting safer confi
 
 Does we need to change our defaults or simply add a new checkbox to enforce following options?
 
-## Remove Gmail red paddlock
+## Apache
+
+References:
+https://community.nethserver.org/t/template-etc-httpd-conf-d-ssl-conf/8778/14?u=giacomo
+
+
+## Postfix: remove Gmail red paddlock
 
 Whenever possible, use TLS encryption for SMTP.
 
@@ -27,7 +33,7 @@ References:
 - https://support.google.com/transparencyreport/answer/7381230
 - https://www.quora.com/Received-an-email-from-Google-with-a-red-unlocked-sign-that-says-this-message-was-not-encrypted-What-does-it-mean
 
-## Disable old ciphers
+## Postfix: disable old ciphers
 
 Postfix configuration:
 
