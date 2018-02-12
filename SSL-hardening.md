@@ -4,8 +4,10 @@ Does we need to change our defaults or simply add a new checkbox to enforce foll
 
 ## Apache
 
-References:
+Disable SSLv2 and improve ciphers.
 
+References:
+https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/security_guide/sec-hardening_tls_configuration
 https://community.nethserver.org/t/template-etc-httpd-conf-d-ssl-conf/8778/14?u=giacomo
 
 
