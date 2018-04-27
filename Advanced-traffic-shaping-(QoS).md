@@ -11,10 +11,18 @@ A commonly requested feature is also to limit and reserve the bandwith for speci
 - [ ] Replace Shorewall `Simple` traffic shaping with external script
 - [ ] Use tc-gen to create QoS rules
 - [ ] Create a default set of rules for commonly used TCP TOS
+- [ ] Evaluate if tc-gen can be replaced by FireQOS
 - [ ] Add support for rules using on markers
 - [ ] Add support for rules using NDPI markers
 
 ## References
 
+QoS scripts:
 - https://github.com/hkbakke/tc-gen
+- https://github.com/firehol/firehol/wiki/FireQOS
 
+TOS:
+- https://en.wikipedia.org/wiki/Type_of_service
+- https://www.savvius.com/networking-glossary/tcp_ip_overview/ip/ip_tos/
+- https://www.tucny.com/Home/dscp-tos
+- http://www.rhyshaden.com/ipdgram.htm
