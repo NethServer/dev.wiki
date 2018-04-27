@@ -26,3 +26,6 @@ TOS:
 - https://www.savvius.com/networking-glossary/tcp_ip_overview/ip/ip_tos/
 - https://www.tucny.com/Home/dscp-tos
 - http://www.rhyshaden.com/ipdgram.htm
+
+Community:
+- https://community.nethserver.org/t/nethserver-vs-pfsense-qos/8580/18
