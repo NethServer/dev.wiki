@@ -19,7 +19,7 @@ A commonly requested feature is also to limit and reserve the bandwith for speci
 
 QoS scripts:
 - https://github.com/hkbakke/tc-gen
-- https://github.com/firehol/firehol/wiki/FireQOS
+- https://github.com/firehol/firehol/wiki/FireQOS (RPMS: https://github.com/firehol/packages/releases)
 
 TOS:
 - https://en.wikipedia.org/wiki/Type_of_service
