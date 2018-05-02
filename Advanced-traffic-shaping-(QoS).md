@@ -14,7 +14,30 @@ A commonly requested feature is also to limit and reserve the bandwith for speci
 - [ ] Evaluate if tc-gen can be replaced by FireQOS
 - [ ] Add support for rules using on markers
 - [ ] Add support for rules using NDPI markers
+
 ## Tools
+
+### Install tc-gen
+
+```
+cd /tmp
+wget https://github.com/hkbakke/tc-gen/archive/master.tar.gz
+tar xvzf master.tar.gz
+mv tc-gen-master/src/tc-gen /sbin/
+```
+
+**Shorewall configuration**
+```
+echo "fireqos clear_all_qos" > /etc/shorewall/tcstart
+echo "fireqos start" >> /etc/shorewall/tcstart
+```
+
+
+### Install FireQOS
+
+```
+yum install https://github.com/firehol/packages/releases/download/2017-10-14-1440/firehol-3.1.5-1.el7.centos.noarch.rpm --enablerepo=cr
+```
 
 ### Install netdata
 ```
@@ -26,6 +49,7 @@ signal-event firewall-adjust
 ```
 
 Access: http://<servername>:19999/
+
 
 ## References
 
