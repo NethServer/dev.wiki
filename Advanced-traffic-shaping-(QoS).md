@@ -15,7 +15,7 @@ A commonly requested feature is also to limit and reserve the bandwith for speci
   chmod a+x /etc/shorewall/tcstart
   signal-event firewall-adjust
   ```
-- [ ] Use tc-gen to create QoS rules
+- [x] Use tc-gen to create QoS rules
 - [ ] Create a default set of rules for commonly used TCP TOS
 - [ ] Evaluate if tc-gen can be replaced by FireQOS
 - [ ] Add support for rules using on markers
