@@ -14,6 +14,15 @@ A commonly requested feature is also to limit and reserve the bandwith for speci
 - [ ] Evaluate if tc-gen can be replaced by FireQOS
 - [ ] Add support for rules using on markers
 - [ ] Add support for rules using NDPI markers
+## Tools
+
+### Install netdata
+```
+yum install https://github.com/firehol/packages/releases/download/2017-10-14-1440/netdata-1.7.0-1.el6.x86_64.rpm
+change "bind to" option inside /etc/netdata/netdata.conf
+config set fw_netdata service access private status enabled TCPPort 19999
+signal-event firewall-adjust
+```
 
 ## References
 
