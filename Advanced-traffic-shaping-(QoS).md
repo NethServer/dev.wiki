@@ -8,7 +8,13 @@ A commonly requested feature is also to limit and reserve the bandwith for speci
 
 ## Steps 
 
-- [ ] Replace Shorewall `Simple` traffic shaping with external script
+- [x] Replace Shorewall `Simple` traffic shaping with external script
+  ```
+  config setprop firewall tc Yes
+  touch /etc/shorewall/tcstart
+  chmod a+x /etc/shorewall/tcstart
+  signal-event firewall-adjust
+  ```
 - [ ] Use tc-gen to create QoS rules
 - [ ] Create a default set of rules for commonly used TCP TOS
 - [ ] Evaluate if tc-gen can be replaced by FireQOS
@@ -48,7 +54,7 @@ config set fw_netdata service access private status enabled TCPPort 19999
 signal-event firewall-adjust
 ```
 
-Access: http://<servername>:19999/
+Access: `http://<servername>:19999/`
 
 
 ## References
