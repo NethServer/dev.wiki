@@ -19,10 +19,13 @@ A commonly requested feature is also to limit and reserve the bandwith for speci
 ### Install netdata
 ```
 yum install https://github.com/firehol/packages/releases/download/2017-10-14-1440/netdata-1.7.0-1.el6.x86_64.rpm
-change "bind to" option inside /etc/netdata/netdata.conf
+sed -i 's/localhost/0.0.0.0/' /etc/netdata/netdata.conf
+systemctl start netdata
 config set fw_netdata service access private status enabled TCPPort 19999
 signal-event firewall-adjust
 ```
+
+Access: http://<servername>:19999/
 
 ## References
 
