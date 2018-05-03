@@ -24,8 +24,9 @@ A commonly requested feature is also to limit and reserve the bandwith for speci
   - [x] Prevent starvation: `TCPriority`
   - [x] Add linklayer options: `TCLinklayer`
   - [x] Add special voip class option: `TCVoipPriority`
-  - [ ] Correctly handle rule priorities
+  - [x] Correctly handle rule priorities
   - [X] Tune default class for existing rules with high and low prio + `TCTosOptimization`
+  - [x] Migrate old configuration
   - [ ] Disable ethernet offloading `ethtool -K ethX tso off gso off gro off`
   - [ ] Test with multi-WAN
   - [ ] Upgrade UI
