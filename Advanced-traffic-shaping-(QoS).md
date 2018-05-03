@@ -21,8 +21,9 @@ A commonly requested feature is also to limit and reserve the bandwith for speci
   
   Initial implementation here: https://github.com/NethServer/nethserver-firewall-base/tree/complex-tc
   - [ ] Custom class creation
-  - [ ] Add linklayer options
-  - [ ] Add special voip class option
+  - [ ] Class priorities: `TCPriority`
+  - [ ] Add linklayer options: `TCLinklayer`
+  - [ ] Add special voip class option: `TCVoipPriority`
   - [ ] Disable ethernet offloading `ethtool -K ethX tso off gso off gro off`
   - [ ] Test with multi-WAN
 
