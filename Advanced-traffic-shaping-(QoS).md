@@ -18,6 +18,7 @@ A commonly requested feature is also to limit and reserve the bandwith for speci
 - [x] Use tc-gen to create QoS rules
 - [X] Evaluate if tc-gen can be replaced by FireQOS **FireQOS is far better than tc-gen**
 - [X] Create a default set of rules for commonly used TCP TOS
+  
   Initial implementation here: https://github.com/NethServer/nethserver-firewall-base/tree/complex-tc
 - [ ] Add support for rules using on markers
 - [ ] Add support for rules using NDPI markers
