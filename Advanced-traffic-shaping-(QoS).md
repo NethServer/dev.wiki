@@ -20,6 +20,12 @@ A commonly requested feature is also to limit and reserve the bandwith for speci
 - [X] Create a default set of rules for commonly used TCP TOS
   
   Initial implementation here: https://github.com/NethServer/nethserver-firewall-base/tree/complex-tc
+  - [ ] Custom class creation
+  - [ ] Add linklayer options
+  - [ ] Add special voip class option
+  - [ ] Disable ethernet offloading `ethtool -K ethX tso off gso off gro off`
+  - [ ] Test with multi-WAN
+
 - [ ] Add support for rules using on markers
 - [ ] Add support for rules using NDPI markers
 
