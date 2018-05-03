@@ -16,21 +16,21 @@ A commonly requested feature is also to limit and reserve the bandwith for speci
   signal-event firewall-adjust
   ```
 - [x] Use tc-gen to create QoS rules
-- [X] Evaluate if tc-gen can be replaced by FireQOS **FireQOS is far better than tc-gen**
-- [X] Create a default set of rules for commonly used TCP TOS
+- [x] Evaluate if tc-gen can be replaced by FireQOS **FireQOS is far better than tc-gen**
+- [x] Create a default set of rules for commonly used TCP TOS
   
   Initial implementation here: https://github.com/NethServer/nethserver-firewall-base/tree/complex-tc
-  - [ ] Custom class creation
-  - [ ] Class priorities: `TCPriority`
-  - [ ] Add linklayer options: `TCLinklayer`
-  - [ ] Add special voip class option: `TCVoipPriority`
+  - [x] Custom class creation
+  - [x] Prevent starvation: `TCPriority`
+  - [x] Add linklayer options: `TCLinklayer`
+  - [x] Add special voip class option: `TCVoipPriority`
   - [ ] Correctly handle rule priorities
   - [ ] Tune default class for existing rules with high and low prio
   - [ ] Disable ethernet offloading `ethtool -K ethX tso off gso off gro off`
   - [ ] Test with multi-WAN
 
-- [ ] Add support for rules using on markers
-- [ ] Add support for rules using NDPI markers
+- [x] Add support for rules using on markers
+- [x] Add support for rules using NDPI markers
 
 ## Tools
 
