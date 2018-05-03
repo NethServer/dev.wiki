@@ -65,6 +65,7 @@ QoS scripts:
 - https://github.com/hkbakke/tc-gen
 - https://github.com/firehol/firehol/wiki/FireQOS 
 - FireQOS RPMS: https://github.com/firehol/packages/releases
+- FireQOS tutorial: https://github.com/firehol/firehol/wiki/FireQOS-Tutorial
 
 TOS:
 - https://en.wikipedia.org/wiki/Type_of_service
