@@ -27,9 +27,9 @@ A commonly requested feature is also to limit and reserve the bandwith for speci
   - [x] Correctly handle rule priorities
   - [X] Tune default class for existing rules with high and low prio + `TCTosOptimization`
   - [x] Migrate old configuration
-  - [ ] Disable ethernet offloading `ethtool -K ethX tso off gso off gro off`
+  - [x] Disable ethernet offloading `ethtool -K ethX tso off gso off gro off`
   - [ ] Test with multi-WAN
-  - [ ] Upgrade UI
+  - [x] Upgrade UI
 
 - [x] Add support for rules using on markers
 - [x] Add support for rules using NDPI markers
