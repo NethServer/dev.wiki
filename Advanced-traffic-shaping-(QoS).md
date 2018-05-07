@@ -31,7 +31,7 @@ A commonly requested feature is also to limit and reserve the bandwith for speci
   - [x] Test with multi-WAN
   - [x] Upgrade UI
   - [ ] Update README
-  - [ ] Implement UI for class management
+  - [x] Implement UI for class management
 
 - [x] Add support for rules using on markers
 - [x] Add support for rules using NDPI markers
