@@ -30,7 +30,7 @@ A commonly requested feature is also to limit and reserve the bandwith for speci
   - [x] Disable ethernet offloading `ethtool -K ethX tso off gso off gro off`
   - [x] Test with multi-WAN
   - [x] Upgrade UI
-  - [ ] Update README
+  - [x] Update README
   - [x] Implement UI for class management
 
 - [x] Add support for rules using on markers
