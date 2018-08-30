@@ -36,27 +36,15 @@ The helper will read all data from the system and send
   Lettura/scrittura del database (mediante API)
   Invoca altri micro-helper per eseguire le azioni (/usr/libexec/nethserver/nethserver-NOME_MODULO/help1-read,help2-write,help3-read)
 
+## Output format
+Success:
+```
+{
+    state: "success",
+    ...
+}
 
-- input
-  3 tipologie
-    STDIN (stringa JSON)
-    File (formato JSON)
-
-- output
-  Formato JSON per il:
-    successo: {
-        state: "success",
-        ...
-    }
-    errore: {
-        state: "error",
-        type: 'NotValid',
-        message: 'Generic validation error reason',
-        attributes: {
-            'MyProp1': 'field-specific error reason',
-            'MyProp2': 'other field-specific error reason'
-        }
-    }
+Error: see https://nethserver.github.io/nethserver-cockpit/api_guidelines#errors
 
 
 i18n:
@@ -73,6 +61,7 @@ CLI:
       system
       ...
   ogni modulo è gestito dal suo helper che permette la scrittura e la lettura di prop, lanciare eventi e gestire template di config
+
 wizard firewall
 
 - hai una red? no (se no torni a configurarla)
