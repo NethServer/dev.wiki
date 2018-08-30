@@ -12,18 +12,16 @@ process = cockpit.spawn("/usr/libexec/nethserver/nethserver-<module_name>/main",
 After spawning the process, the controller gather the standard output to track the task progress.
 At the end, the process exit code will raise an error or a success.
 
+# HELPER
 
+Each cockpit module has its own helper for reading/writing the configuration and execute actions.
+All helpers are saved inside `/usr/libexec/nethserver/nethserver-<module_name>/main` directory.
 
-HELPER
-- path del contenitore di azioni
-  /usr/libexec/nethserver/nethserver-NOME_MODULO/main
+The helper must be executable file and can be written in any language depending on the task.
 
-- linguaggio
-  scelto di volta in volta (perl, python, bash...a seconda delle esigenze)
-
-- tipologie
-  READ
-  WRITE
+There are 2 types of helpers:
+- read
+- write
 
 - struttura
   Validazione (se WRITE) sia sintattica che di precondizione per l'esecuzione del task
