@@ -1,12 +1,12 @@
 # UI
 
-The Javascript controller uses the `cockpit.spwan` to communicate with the backedn.
+The Javascript controller uses the `cockpit.spwan` method communicate with the backend.
 
 Example:
 ```
-  process = cockpit.spawn("/usr/libexec/nethserver/nethserver-NOME_MODULO/main", {
-      "superuser": "require"
-  })
+process = cockpit.spawn("/usr/libexec/nethserver/nethserver-<module_name>/main", {
+    "superuser": "require"
+})
 ```
 
 After spawning the process, the controller gather the standard output to track the task progress.
