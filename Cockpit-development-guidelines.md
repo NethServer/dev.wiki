@@ -1,12 +1,17 @@
-UI
-- chiama:
+# UI
+
+The Javascript controller uses the `cockpit.spwan` to communicate with the backedn.
+
+Example:
+```
   process = cockpit.spawn("/usr/libexec/nethserver/nethserver-NOME_MODULO/main", {
       "superuser": "require"
   })
+```
 
-- attende per l'esito dell'operazione e raccoglie lo standard output (progresso del task)
+After spawning the process, the controller gather the standard output to track the task progress.
+At the end, the process exit code will raise an error or a success.
 
-- attendo per l'exit code del task e termina, con successo o con errore
 
 
 HELPER
