@@ -22,7 +22,7 @@ Success:
     state: "success",
     ...
 }
-
+```
 Error: see https://nethserver.github.io/nethserver-cockpit/api_guidelines#errors
 
 
@@ -31,7 +31,7 @@ Error: see https://nethserver.github.io/nethserver-cockpit/api_guidelines#errors
 The UI translation is performed client-side using.
 Output from helpers should be translated following the system language (LANG) using dynamic strings
 
-## UI interaction
+## Web interface interaction
 
 The Javascript controller uses the `cockpit.spwan` method communicate with the backend.
 
@@ -62,11 +62,15 @@ nethserver --help
       ...
 ```
 
-# wizard firewall
+# Wizard ideas
 
-- hai una red? no (se no torni a configurarla)
-- policy aperto/chiuso
-  se chiuso, quali servizi vuoi aprire?
+Each complex module should have its own wizard to guide the user into the first configuration.
+
+## Firewall ideas
+
+- if the server doesn't have a red interface, force the user to do it
+- show the default policy (everything allowed/blocked)
+- if selected policy is blocked, give a list of well-known services that should be allowed
 
 wizard prima config
 - welcome
