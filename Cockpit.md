@@ -1,0 +1,80 @@
+UI
+- chiama:
+  process = cockpit.spawn("/usr/libexec/nethserver/nethserver-NOME_MODULO/main", {
+      "superuser": "require"
+  })
+
+- attende per l'esito dell'operazione e raccoglie lo standard output (progresso del task)
+
+- attendo per l'exit code del task e termina, con successo o con errore
+
+
+HELPER
+- path del contenitore di azioni
+  /usr/libexec/nethserver/nethserver-NOME_MODULO/main
+
+- linguaggio
+  scelto di volta in volta (perl, python, bash...a seconda delle esigenze)
+
+- tipologie
+  READ
+  WRITE
+
+- struttura
+  Validazione (se WRITE) sia sintattica che di precondizione per l'esecuzione del task
+  Lettura/scrittura del database (mediante API)
+  Invoca altri micro-helper per eseguire le azioni (/usr/libexec/nethserver/nethserver-NOME_MODULO/help1-read,help2-write,help3-read)
+
+- formato
+  Il formato di scambio dati è JSON sia per l'input che per l'output
+
+- input
+  3 tipologie
+    STDIN (stringa JSON)
+    File (formato JSON)
+
+- output
+  Formato JSON per il:
+    successo: {
+        state: "success",
+        ...
+    }
+    errore: {
+        state: "error",
+        type: 'NotValid',
+        message: 'Generic validation error reason',
+        attributes: {
+            'MyProp1': 'field-specific error reason',
+            'MyProp2': 'other field-specific error reason'
+        }
+    }
+
+
+i18n:
+  Per la parte UI, sono staticamente tradotti lato client
+  Per la parte Helper, sono tradotti usando LANG=lang di sistema, creando stringhe dinamiche
+
+CLI:
+  Un semplice wrapper che lista e permette di invocare gli helper
+  es.
+  nethserver --help
+    Available modules:
+      firewall
+      users
+      system
+      ...
+  ogni modulo è gestito dal suo helper che permette la scrittura e la lettura di prop, lanciare eventi e gestire template di config
+wizard firewall
+
+- hai una red? no (se no torni a configurarla)
+- policy aperto/chiuso
+  se chiuso, quali servizi vuoi aprire?
+
+wizard prima config
+- welcome
+- restore
+- hostname
+- date e time
+- security (limitare accesso a 980 e porta 22)
+- network (gateway? si/no si-> scegli e configura red (eth o ppoe))
+- review
