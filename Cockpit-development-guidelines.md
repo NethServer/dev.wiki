@@ -12,7 +12,7 @@ Each helper:
 - can write or read information
 - must validate the input before executing any write operation (like executing a command or changing the esmith db)
 - if needed, must execute the events if the write operation terminate with success
-- can use other helpers to execute multiple actions, the helpers must be places in the same directory of the `main` component (eg. /usr/libexec/nethserver/nethserver-openssh/help1-read)
+- can use other helpers to execute multiple actions, the helpers must be places in the same directory of the `main` component (eg. `/usr/libexec/nethserver/nethserver-openssh/help1-read`)
 
 ## Output format
 
