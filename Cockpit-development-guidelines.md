@@ -1,22 +1,30 @@
 # Module helpers
 
-Each cockpit module has its own helper for reading/writing the configuration and execute actions.
+Each cockpit module has its own helpers for reading/writing the configuration and execute actions.
 All helpers are saved inside `/usr/libexec/nethserver/nethserver-<module_name>/` directory.
 
-The helper must be an executable file named `main` and can be written in any language depending on the task.
-Example: `/usr/libexec/nethserver/nethserver-openssh/main`.
+Each module has 3 helpers:
+- read: read and report the status and the configuration of the modules
+- validate: validate the input using syntax validators and system-wide validators
+- write: update the database and execute the events
 
 Each helper:
-- must be an executable file named `main` and can be written in any language depending on the task, like `/usr/libexec/nethserver/nethserver-openssh/main`
+- must be an executable file, it can be written in any language depending on the task
+  Example: `/usr/libexec/nethserver/nethserver-openssh/read`.
 - uses JSON format for input and output; the JSON can be read as input from STDIN or a file
-- can write or read information
-- must validate the input before executing any write operation (like executing a command or changing the esmith db)
-- if needed, must execute the events if the write operation terminate with success
-- can use other helpers to execute multiple actions, the helpers must be places in the same directory of the `main` component (eg. `/usr/libexec/nethserver/nethserver-openssh/help1-read`)
+- can use other helpers to execute multiple actions, the helpers must be places in the same directory (eg. `/usr/libexec/nethserver/nethserver-openssh/help1-read`)
 
 ## Output format
 
-Success:
+Read helper:
+```
+{
+  "status" : { ... }
+  "configuration": { ...}
+}
+```
+
+Success message:
 ```
 {
     state: "success",
