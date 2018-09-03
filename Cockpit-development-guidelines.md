@@ -24,6 +24,35 @@ Read helper:
 }
 ```
 
+Example:
+```
+{
+    "configuration": {
+        "name": "sshd",
+        "props": {
+            "LoginGraceTime": "2m",
+            "MaxAuthTries": "6",
+            "PasswordAuthentication": "yes",
+            "PermitRootLogin": "yes",
+            "Protocol": "2",
+            "TCPPort": "22",
+            "UsePAM": "yes",
+            "access": "green,red",
+            "status": "enabled"
+        },
+        "type": "service"
+    },
+    "status": {
+        "connections": [
+            {
+                "local": "192.168.5.246:ssh",
+                "peer": "192.168.5.22:54478"
+            }
+        ]
+    }
+}
+```
+
 Success message:
 ```
 {
