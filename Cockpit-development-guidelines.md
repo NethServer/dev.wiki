@@ -4,9 +4,9 @@ Each cockpit module has its own helpers for reading/writing the configuration an
 All helpers are saved inside `/usr/libexec/nethserver/nethserver-<module_name>/` directory.
 
 Each module has 3 helpers:
-- read: read and report the status and the configuration of the modules
-- validate: validate the input using syntax validators and system-wide validators
-- write: update the database and execute the events
+- `read`: read and report the status and the configuration of the modules
+- `validate`: validate the input using syntax validators and system-wide validators
+- `write`: update the database and execute the events
 
 Each helper:
 - must be an executable file, it can be written in any language depending on the task
@@ -41,7 +41,7 @@ Output from helpers should be translated following the system language (LANG) us
 
 ## Web interface interaction
 
-The Javascript controller uses the `cockpit.spwan` method communicate with the backend.
+The Javascript controller uses the `cockpit.spawn` method communicate with the backend.
 
 Example:
 ```
