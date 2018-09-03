@@ -4,9 +4,9 @@ Each cockpit module has its own helpers for reading/writing the configuration an
 All helpers are saved inside `/usr/libexec/nethserver/nethserver-<module_name>/` directory.
 
 Each module has 3 helpers:
-- `read`: read and report the status and the configuration of the modules
+- `get`: read and report the status and the configuration of the modules
 - `validate`: validate the input using syntax validators and system-wide validators
-- `write`: update the database and execute the events
+- `put`: update the database and execute the events
 
 Each helper:
 - must be an executable file, it can be written in any language depending on the task
@@ -109,8 +109,9 @@ Each complex module should have its own wizard to guide the user into the first 
 - show the default policy (everything allowed/blocked)
 - if selected policy is blocked, give a list of well-known services that should be allowed
 
-## First configuration- welcome
+## First configuration
 
+- welcome
 - restore backup
 - set hostname
 - set date e time
