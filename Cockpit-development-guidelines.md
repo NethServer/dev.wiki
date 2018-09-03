@@ -2,26 +2,30 @@
 
 Each cockpit module has its own helpers for reading/writing the configuration and execute actions.
 All helpers are saved inside `/usr/libexec/nethserver/ui/<controller_name>/` directory.
-/usr/libexec/nethserver/ui/users/<read>
-/usr/libexec/nethserver/ui/edit-user/<read>
-/usr/libexec/nethserver/ui/create-user/<read>
-/usr/libexec/nethserver/ui/delete-user/<read>
 
+User example:
 
-Each module has 3 helpers:
+- /usr/libexec/nethserver/ui/users/
+- /usr/libexec/nethserver/ui/edit-user/
+- /usr/libexec/nethserver/ui/create-user/
+- /usr/libexec/nethserver/ui/delete-user/
+
+Each controller can have 3 helpers:
 - `get`: read and report the status and the configuration of the modules
 - `validate`: validate the input using syntax validators and system-wide validators
 - `put`: update the database and execute the events
 
 Each helper:
 - must be an executable file, it can be written in any language depending on the task
-  Example: `/usr/libexec/nethserver/nethserver-openssh/read`.
-- uses JSON format for input and output; the JSON can be read as input from STDIN or a file
-- can use other helpers to execute multiple actions, the helpers must be places in the same directory (eg. `/usr/libexec/nethserver/nethserver-openssh/help1-read`)
+  Example: `/usr/libexec/nethserver/openssh/read`.
+- uses JSON format for input and output; the JSON can must be read as input from STDIN
+- can use other helpers to execute multiple actions, the helpers must be placed in the same directory (eg. `/usr/libexec/nethserver/openssh/help1-read`)
 
 ## Output format
 
-Read helper:
+### get
+
+The read help should output the status of the system related to module and the current configuration:
 ```
 {
   "status" : { ... }
@@ -29,7 +33,7 @@ Read helper:
 }
 ```
 
-Example:
+Example for OpenSSH:
 ```
 {
     "configuration": {
@@ -58,6 +62,9 @@ Example:
 }
 ```
 
+### validate
+
+### put
 Success message:
 ```
 {
