@@ -4,6 +4,12 @@ Each cockpit module has its own helpers for reading/writing the configuration an
 All helpers are saved inside `/usr/libexec/nethserver/api/<controller_name>/` directory.
 
 Helpers:
+- create: create a new record and apply the configuration
+- read: read the system status and the current configuration
+- update { object }
+- delete { key }
+- validate { key }
+
 
 - create { object }
 ```
