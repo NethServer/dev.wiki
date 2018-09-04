@@ -6,17 +6,25 @@ All helpers are saved inside `/usr/libexec/nethserver/api/<controller_name>/` di
 Helpers:
 
 - create { object }
-  {"props":{"IpAddress":"192.168.5.205","Description":"nethvoice sviluppo"},"name":"yamakako.nethesis.it","type":"remote"}
+```
+  {"props":{"IpAddress":"192.168.5.205","Description":"nethvoice s viluppo"},"name":"yamakako.nethesis.it","type":"remote"}
+```
 - read { key }?
+```
   { "name": "myobjectname" }
+```
 - update { object }
+```
   {"props":{"IpAddress":"192.168.5.205","Description":"nethvoice sviluppo"},"name":"yamakako.nethesis.it","type":"remote"}
-
+```
 - delete { key }
+```
   { "name": "myobjectname" }
+```
 - validate { key }
+```
   {"props":{"IpAddress":"192.168.5.205","Description":"nethvoice sviluppo"},"name":"yamakako.nethesis.it","type":"remote"}
-
+```
 
 User example:
 
