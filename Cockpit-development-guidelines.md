@@ -6,9 +6,13 @@ All helpers are saved inside `/usr/libexec/nethserver/api/<controller_name>/` di
 User example:
 
 - /usr/libexec/nethserver/api/users/
-- /usr/libexec/nethserver/api/edit-user/
-- /usr/libexec/nethserver/api/create-user/
-- /usr/libexec/nethserver/api/delete-user/
+  create { object }
+  read { key }?
+  update { object }
+  delete { key }
+  validate { key }
+
+
 
 Each controller can have 3 helpers:
 - `get`: read and report the status and the configuration of the modules
@@ -93,22 +97,6 @@ process = cockpit.spawn("/usr/libexec/nethserver/nethserver-<module_name>/main",
 After spawning the process, the controller gather the standard output to track the task progress.
 
 At the end, the process exit code will raise an error or a success.
-
-## Wrapper
-
-(Nice to have).
-
-A wrapper should be able to list and launch all helpers.
-
-Example:
-```
-nethserver --help
-    Available modules:
-      firewall
-      users
-      system
-      ...
-```
 
 # Wizard ideas
 
