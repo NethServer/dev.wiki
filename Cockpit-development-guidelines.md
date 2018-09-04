@@ -69,7 +69,6 @@ Success message:
 ```
 {
     state: "success",
-    ...
 }
 ```
 Error: see https://nethserver.github.io/nethserver-cockpit/api_guidelines#errors
