@@ -1,14 +1,14 @@
 # Module helpers
 
 Each cockpit module has its own helpers for reading/writing the configuration and execute actions.
-All helpers are saved inside `/usr/libexec/nethserver/ui/<controller_name>/` directory.
+All helpers are saved inside `/usr/libexec/nethserver/api/<controller_name>/` directory.
 
 User example:
 
-- /usr/libexec/nethserver/ui/users/
-- /usr/libexec/nethserver/ui/edit-user/
-- /usr/libexec/nethserver/ui/create-user/
-- /usr/libexec/nethserver/ui/delete-user/
+- /usr/libexec/nethserver/api/users/
+- /usr/libexec/nethserver/api/edit-user/
+- /usr/libexec/nethserver/api/create-user/
+- /usr/libexec/nethserver/api/delete-user/
 
 Each controller can have 3 helpers:
 - `get`: read and report the status and the configuration of the modules
