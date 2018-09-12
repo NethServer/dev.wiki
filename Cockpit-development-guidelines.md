@@ -107,25 +107,6 @@ Success message:
 Error: see https://nethserver.github.io/nethserver-cockpit/api_guidelines#errors
 
 
-## i18n
-
-The UI translation is performed client-side using.
-Output from helpers should be translated following the system language (LANG) using dynamic strings
-
-## Web interface interaction
-
-The Javascript controller uses the `cockpit.spawn` method communicate with the backend.
-
-Example:
-```
-process = cockpit.spawn("/usr/libexec/nethserver/nethserver-<module_name>/main", {
-    "superuser": "require"
-})
-```
-
-After spawning the process, the controller gather the standard output to track the task progress.
-
-At the end, the process exit code will raise an error or a success.
 
 # Wizard ideas
 
