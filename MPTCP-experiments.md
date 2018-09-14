@@ -5,6 +5,7 @@ How to transform a NethServer on a MPTCP server.
 ## Install on NethServer
 Commands:
 ```
+yum update
 cat <<EOF> /etc/yum.repos.d/bintray-cpaasch-rpm.repo
 [bintray-cpaasch-rpm]
 name=bintray-cpaasch-rpm
