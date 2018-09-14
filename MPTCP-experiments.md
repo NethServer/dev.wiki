@@ -47,6 +47,12 @@ wget -O /usr/local/bin/multipath https://www.openmptcprouter.com/server/multipat
 chmod 755 /usr/local/bin/multipath
 ```
 
+Install glorytun-tcp:
+```
+wget -O /usr/local/bin/glorytun-tcp https://github.com/angt/glorytun/releases/download/v0.0.35/glorytun-0.0.35-x86_64.bin
+chmod a+x /usr/local/bin/glorytun-tcp
+```
+
 Set mptcp kernel as default and reboot: 
 ```
 grub2-set-default 0 && reboot
