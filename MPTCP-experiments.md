@@ -53,6 +53,8 @@ grub2-set-default 0 && reboot
 ```
 
 ## Configuration
+
+### Glorytun
 ```
 mkdir -p /etc/glorytun/tun0
 cat <<EOF>/etc/glorytun/tun0/env
@@ -65,6 +67,10 @@ OPTIONS="chacha20 retry count -1 const 50000 timeout 40000 keepalive count 5 idl
 EOF
 
 echo MYSECRET  > /etc/glorytun/tun0/key
+touch /etc/glorytun/tun0/post.sh
+chmod a+x /etc/glorytun/tun0/post.sh
+systemctl start glorytun@tun0
+
 ```
 
 ## Sources 
