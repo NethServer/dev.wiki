@@ -52,6 +52,21 @@ Set mptcp kernel as default and reboot:
 grub2-set-default 0 && reboot
 ```
 
+## Configuration
+```
+mkdir -p /etc/glorytun/tun0
+cat <<EOF>/etc/glorytun/tun0/env
+PORT=65001
+DEV=tun0
+SERVER=true
+MPTCP=true
+IPV6=true
+OPTIONS="chacha20 retry count -1 const 50000 timeout 40000 keepalive count 5 idle 60 interval 2 buffer-size 65500 multiqueue"
+EOF
+
+echo MYSECRET  > /etc/glorytun/tun0/key
+```
+
 ## Sources 
 
 - iproute: https://copr-be.cloud.fedoraproject.org/results/kenjiro/iproute-mptcp/fedora-20-x86_64/iproute-0.88-2.fc21/iproute-0.88-2.fc20.x86_64.rpm
