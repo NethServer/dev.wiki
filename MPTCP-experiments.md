@@ -52,6 +52,11 @@ Set mptcp kernel as default and reboot:
 grub2-set-default 0 && reboot
 ```
 
+After the reboot, check multipath tcp is enabled:
+```
+curl http://www.multipath-tcp.org
+```
+
 ## Configuration
 
 ### Glorytun
@@ -77,4 +82,4 @@ systemctl restart glorytun@tun0
 ## Not supported
 
 - simple-obfs
-- glorytun-udp
+
