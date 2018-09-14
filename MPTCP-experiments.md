@@ -3,10 +3,14 @@
 How to transform a NethServer on a MPTCP server.
 
 ## Install on NethServer
-Commands:
-```
-yum update
 
+Make sure the system is fully updated:
+```
+yum update -y
+```
+
+Configure extra repositories:
+```
 cat <<EOF> /etc/yum.repos.d/bintray-cpaasch-rpm.repo
 [bintray-cpaasch-rpm]
 name=bintray-cpaasch-rpm
@@ -26,16 +30,28 @@ repo_gpgcheck=0
 enabled=0
 priority=1
 EOF
+```
 
+Remove standard tools:
+```
 rpm -e --nodeps iproute net-tools
+```
+
+Install kernel and mptcp tools:
+```
 yum --disablerepo=base --enablerepo=bintray-cpaasch-rpm,mptcp install  net-tools-mptcp_v0.94 kernel
 yum --disablerepo=base,bintray-cpaasch-rpm --enablerepo=mptcp install iproute
-grub2-set-default 0 && reboot
 yum --enablerepo=mptcp install shadowsocks-libev glorytun
 
 wget -O /usr/local/bin/multipath https://www.openmptcprouter.com/server/multipath
 chmod 755 /usr/local/bin/multipath
 ```
+
+Set mptcp kernel as default and reboot: 
+```
+grub2-set-default 0 && reboot
+```
+
 ## Sources 
 
 - iproute: https://copr-be.cloud.fedoraproject.org/results/kenjiro/iproute-mptcp/fedora-20-x86_64/iproute-0.88-2.fc21/iproute-0.88-2.fc20.x86_64.rpm
