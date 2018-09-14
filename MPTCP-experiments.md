@@ -30,3 +30,8 @@ yum --enablerepo=mptcp install shadowsocks-libev glorytun
 wget -O /usr/local/bin/multipath https://www.openmptcprouter.com/server/multipath
 chmod 755 /usr/local/bin/multipath
 ```
+
+## Not supported
+
+- simple-obfs
+- glorytun-udp
