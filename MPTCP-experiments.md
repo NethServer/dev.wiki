@@ -55,22 +55,14 @@ grub2-set-default 0 && reboot
 ## Configuration
 
 ### Glorytun
+
+Use config-helper:
 ```
-mkdir -p /etc/glorytun/tun0
-cat <<EOF>/etc/glorytun/tun0/env
-PORT=65001
-DEV=tun0
-SERVER=true
-MPTCP=true
-IPV6=true
-OPTIONS="chacha20 retry count -1 const 50000 timeout 40000 keepalive count 5 idle 60 interval 2 buffer-size 65500 multiqueue"
-EOF
-
-echo MYSECRET  > /etc/glorytun/tun0/key
-touch /etc/glorytun/tun0/post.sh
-chmod a+x /etc/glorytun/tun0/post.sh
-systemctl start glorytun@tun0
-
+glorytun-setup
+```
+Start:
+```
+systemctl restart glorytun@tun0
 ```
 
 ## Sources 
