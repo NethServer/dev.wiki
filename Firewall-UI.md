@@ -47,7 +47,7 @@ A separate box must allow to configure the Multiwan general parameters:
 A separate section that show service classes and allow to create new ones.
 
 Show also:
-- fireqos statys
+- fireqos status
 - 
 
 Check if is it possible to sefine a service class for a specific interface/connectivity?
