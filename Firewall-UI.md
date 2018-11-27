@@ -13,6 +13,13 @@
 - [ ] create a provider with same label's name, if label is not provided, use `redX`
 - [ ] set a weigh equal to 1
 
+## Firewall dashboard
+
+- network topology
+- provider status
+- number of: rules, port forwards, objects, source nat, routes, hosts (from arp scan), vpns
+- status of: web proxy, web filter, ips, fail2ban, hotspot, flashstart
+
 ## WAN section
 
 This section hosts the specific parameters of Internet connectivities : MultiWAN and bandwidth.
