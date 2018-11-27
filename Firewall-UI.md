@@ -1,26 +1,29 @@
 ## Network
 - [ ] show subnet mask in CIDR notation
 - [ ] show gateway of red interfaces (details section or other way)
+- [ ] show gateway of green interface if there are no red networks 
 - [ ] show actual routing table (ip ro)
 - [ ] show link state for active interfaces
 - [ ] interface's label must be mandatory 
 - [ ] show a standard label name(customizable) when editing a new interface (e.g. green1)
 
+
 ### Actions to do automatically when a new red is created
 
-- [ ] create a provider with same label's name 
+- [ ] create a provider with same label's name, if label is not provided, use `redX`
 - [ ] set a weigh equal to 1
 
 ## WAN section
 
 This section hosts the specific parameters of Internet connectivities : MultiWAN and bandwidth.
 This section must allow editing of following parameters for each red:
-* provider name
+* provider name (reuse nslabel parameter from network interface)
 * Weight
 * Upload bandwidth
 * Download bandwidth
 
 ### yellow hints
+
 * Provider name equal to standard
 * bandwidth parameters equals to zero (only in traffic shaping?)
 
@@ -36,9 +39,14 @@ A separate box must allow to configure the Multiwan general parameters:
 ## Traffic Shaping section
 A separate section that show service classes and allow to create new ones.
 
+Show also:
+- fireqos statys
+- 
+
+Check if is it possible to sefine a service class for a specific interface/connectivity?
 
 ### yellow hints
 * bandwidth parameters equals to zero
 
-Define a service class for a specific interface/connectivity?
+
 
