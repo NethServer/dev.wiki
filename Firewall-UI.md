@@ -36,6 +36,9 @@ A separate box must allow to configure the Multiwan general parameters:
 ## Traffic Shaping section
 A separate section that show service classes and allow to create new ones.
 
+
 ### yellow hints
 * bandwidth parameters equals to zero
+
+Define a service class for a specific interface/connectivity?
 
