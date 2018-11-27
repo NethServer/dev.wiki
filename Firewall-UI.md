@@ -50,7 +50,7 @@ Show also:
 - fireqos status
 - 
 
-Check if is it possible to sefine a service class for a specific interface/connectivity?
+Check if is it possible to define a service class for a specific interface/connectivity?
 
 ### yellow hints
 * bandwidth parameters equals to zero
