@@ -4,7 +4,7 @@
 - [ ] show gateway of green interface if there are no red networks 
 - [ ] show actual routing table (ip ro)
 - [ ] show link state for active interfaces
-- [ ] interface's label could be to generate (multiWAN provider)
+- [ ] interface's label could be generated (multiWAN provider)
 - [ ] show a standard label name(customizable) when editing a new interface (e.g. green1)
 
 
