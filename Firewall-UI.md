@@ -1,9 +1,9 @@
 ## Network
-- [ ] show subnet mask in CIDR notation
-- [ ] show gateway of red interfaces (details section or other way)
-- [ ] show gateway of green interface if there are no red networks 
-- [ ] show actual routing table (ip ro)
-- [ ] show link state for active interfaces
+- [x] show subnet mask in CIDR notation
+- [x] show gateway of red interfaces (details section or other way)
+- [x] show gateway of green interface if there are no red networks 
+- [x] show actual routing table (ip ro)
+- [x] show link state for active interfaces
 - [ ] interface's label could be generated (multiWAN provider)
 - [ ] show a standard label name(customizable) when editing a new interface (e.g. green1)
 
