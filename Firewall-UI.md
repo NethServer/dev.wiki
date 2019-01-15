@@ -19,7 +19,7 @@
 - [ ] provider status
 - [ ] number of: rules, port forwards, objects, source nat, routes, hosts (from arp scan), vpns
 - [ ] status of: web proxy, web filter, ips, fail2ban, hotspot, flashstart
-- [ ] conntrack
+- [ ] number of connections for each protocol (from conntrack)
 
 ## WAN section
 
