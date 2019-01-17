@@ -45,7 +45,9 @@ A separate box must allow to configure the Multiwan general parameters:
 
 
 ## Traffic Shaping section
-A separate section that show service classes and allow to create new ones.
+A separate section that shows service classes and allows to create new ones.
+
+* If there are no classes (new install), present a wizard or button to create a default minimal configuration.
 
 Show also:
 - fireqos status
