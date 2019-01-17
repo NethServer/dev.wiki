@@ -4,22 +4,22 @@
 - [x] show gateway of green interface if there are no red networks 
 - [x] show actual routing table (ip ro)
 - [x] show link state for active interfaces
-- [ ] interface's label could be generated (multiWAN provider)
-- [ ] show a standard label name(customizable) when editing a new interface (e.g. green1)
+- [x] interface's label could be generated (multiWAN provider)
+- [x] show a standard label name(customizable) when editing a new interface (e.g. green1)
 
 
 ### Actions to do automatically when a new red is created
 
-- [ ] create a provider with same label's name, if label is not provided, use `redX`
-- [ ] set a weigh equal to 1
+- [x] create a provider with same label's name, if label is not provided, use `redX`
+- [x] set a weigh equal to 1
 
 ## Firewall dashboard
 
-- [ ] network topology
-- [ ] provider status
-- [ ] number of: rules, port forwards, objects, source nat, routes, hosts (from arp scan), vpns
-- [ ] status of: web proxy, web filter, ips, fail2ban, hotspot, flashstart
-- [ ] number of connections for each protocol (from conntrack)
+- [x] network topology
+- [x] provider status
+- [x] number of: rules, port forwards, objects, source nat, routes, hosts (from arp scan), vpns
+- [x] status of: web proxy, web filter, ips, fail2ban, hotspot, flashstart
+- [x] number of connections for each protocol (from conntrack)
 
 ## WAN section
 
