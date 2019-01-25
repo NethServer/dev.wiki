@@ -3,18 +3,20 @@
  - `iftop -t` (yum install iftop), with execRaw
 
 ## WAN
-- Hide graph by default
+- Hide graph by default or bar graph?
 - speedtest: disable fireqos
 - add divert rules
 - if active backup, highlight primary red
 
 - Wan configuration same style as "Password policy" from Users page
 - Wan list closed by default: if IN/OUT is 0, add a warning symbol
-- Divert rules list
+- Divert rules list ... where?
 
 ## Traffic shaping
 - Hide graph by default
 - Show bindTo interfaces near class name
+- Classes: reduce line height 
+- QoS rules
 
 ## Port forward
 - Add support to comma-separated source port
