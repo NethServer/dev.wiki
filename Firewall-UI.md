@@ -13,7 +13,7 @@
 ## Traffic shaping
 - Hide graph by default
 - Show bindTo interfaces near class name
-- Classes: reduce line height 
+- Classes: reduce line height (download and upload on same line)
 - QoS rules
 
 ## Port forward
@@ -33,8 +33,7 @@
 
 ## yellow hints
 
-* WAN: bandwidth parameters equals to zero
-
+- WAN: bandwidth parameters equals to zero
 
 # Firewall menu
 
