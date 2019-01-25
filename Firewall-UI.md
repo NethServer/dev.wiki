@@ -6,14 +6,14 @@
 - Hide graph by default or bar graph?
 - speedtest: disable fireqos
 - if active backup, highlight primary red
-- Wan configuration same style as "Password policy" from Users page
-- Wan list closed by default: if IN/OUT is 0, add a warning symbol
+- ~Wan configuration same style as "Password policy" from Users page~
+- ~Wan list closed by default: if IN/OUT is 0, add a warning symbol~
 - Divert rules list ... where?
 
 ## Traffic shaping
 - Hide graph by default
 - Show bindTo interfaces near class name
-- Classes: reduce line height (download and upload on same line)
+- ~Classes: reduce line height (download and upload on same line)~
 - QoS rules
 
 ## Port forward
@@ -32,8 +32,6 @@
 - On port forward list, associate service type to port ( ex. 25 (smtp) )
 
 ## yellow hints
-
-- WAN: bandwidth parameters equals to zero
 
 # Firewall menu
 
