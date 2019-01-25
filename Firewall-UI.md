@@ -5,9 +5,7 @@
 ## WAN
 - Hide graph by default or bar graph?
 - speedtest: disable fireqos
-- add divert rules
 - if active backup, highlight primary red
-
 - Wan configuration same style as "Password policy" from Users page
 - Wan list closed by default: if IN/OUT is 0, add a warning symbol
 - Divert rules list ... where?
