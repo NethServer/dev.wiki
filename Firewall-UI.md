@@ -3,10 +3,17 @@
  - `iftop -t` (yum install iftop), with execRaw
 
 ## WAN
-- Use provider name (`nslabel`) instead of provider id
+- Hide graph by default
+- speedtest: disable fireqos
+- add divert rules
+- if active backup, highlight primary red
+
+- Wan configuration same style as "Password policy" from Users page
+- Wan list closed by default: if IN/OUT is 0, add a warning symbol
+- Divert rules list
 
 ## Traffic shaping
-- Use provider name (`nslabel`) instead of provider id
+- Hide graph by default
 - Show bindTo interfaces near class name
 
 ## Port forward
@@ -29,5 +36,14 @@
 * WAN: bandwidth parameters equals to zero
 
 
+# Firewall menu
+
+- separate sNAT from port forwarding
+
+# Not firewall
+
+- Try to remove application header
+- Move the "add shortcut" inside the dashboard
+- category tag: where to place?
 
 
