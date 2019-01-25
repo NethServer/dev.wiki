@@ -40,12 +40,12 @@
 
 # Firewall menu
 
-- separate sNAT from port forwarding
+- ~separate sNAT from port forwarding~
 
 # Not firewall
 
-- Try to remove application header
-- Move the "add shortcut" inside the dashboard
+- ~Try to remove application header~
+- ~Move the "add shortcut" inside the dashboard or app list~
 - category tag: where to place?
 
 
