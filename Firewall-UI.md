@@ -41,6 +41,6 @@
 
 - ~Try to remove application header~
 - ~Move the "add shortcut" inside the dashboard or app list~
-- category tag: where to place?
+- category tag: where to place? (Security, Service or NethSecurity or NethService)
 
 
