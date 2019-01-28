@@ -3,7 +3,7 @@
  - `iftop -t` (yum install iftop), with execRaw
 
 ## WAN
-- Hide graph by default or bar graph?
+- ~Hide graph by default~
 - speedtest: disable fireqos
 - if active backup, highlight primary red
 - ~Wan configuration same style as "Password policy" from Users page~
@@ -11,7 +11,7 @@
 - Divert rules list ... where?
 
 ## Traffic shaping
-- Hide graph by default
+- ~Hide graph by default~
 - Show bindTo interfaces near class name
 - ~Classes: reduce line height (download and upload on same line)~
 - QoS rules...where?
