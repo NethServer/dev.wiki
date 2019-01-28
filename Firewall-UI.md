@@ -14,7 +14,7 @@
 - Hide graph by default
 - Show bindTo interfaces near class name
 - ~Classes: reduce line height (download and upload on same line)~
-- QoS rules
+- QoS rules...where?
 
 ## Port forward
 - Add support to comma-separated source port
