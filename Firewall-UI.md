@@ -12,7 +12,7 @@
 
 ## Traffic shaping
 - ~Hide graph by default~
-- Show bindTo interfaces near class name
+- ~Show bindTo interfaces near class name~
 - ~Classes: reduce line height (download and upload on same line)~
 - QoS rules...where?
 
