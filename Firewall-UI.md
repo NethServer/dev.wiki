@@ -19,11 +19,11 @@
 ## Port forward
 - ~Add support to comma-separated source port~
 - ~Disable destination port if soruce port has range or commas~
-- Port forward action must be:
-  - edit
-  - enable/disable
-  - duplicate
-  - delete
+- ~Port forward action must be:~
+  - ~edit~
+  - ~enable/disable~
+  - ~duplicate~
+  - ~delete~
 - ~Port forward list order by source port~
 - ~Change group title with: `Destination: host-name (host-ip) host-description~
 - ~Add support to GRE protocol~
