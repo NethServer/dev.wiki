@@ -17,7 +17,7 @@
 - QoS rules...where?
 
 ## Port forward
-- ~Add support to comma-separated source port~
+- Add support to comma-separated source port
 - ~Disable destination port if soruce port has range or commas~
 - ~Port forward action must be:~
   - ~edit~
