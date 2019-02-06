@@ -37,6 +37,56 @@
 
 - ~separate sNAT from port forwarding~
 
+## Firewall Objects
+- remove time conditions from firewall objects, put them in a separate section , they will be shared with content filter 
+- Tab order:  Host (s) -  Host groups - Network (s) - IP Range - Zones - Services
+- Allow add more hosts or network to one entry (alias)
+
+
+## Firewall Rules
+The aim is to allow admin to understand in the most simple way the rule flow
+
+### Rule Creation Form
+
+1. Source
+
+  A radio button with
+- Role (green, blue, orange, red, hotspot, vpn , firewall) (ivpn?ovpn? it would be great;-))
+- Obj :search on host(s)hostgrp,network(s), zone : if doesn't match allow to create a rule with a numeric value
+- Invert checkbox 
+
+2. Rule Action (accept, reject, drop)
+3. Quick rule (checkbox) -> rule acts on every connection, also on related and established
+4. Destination (same as source)
+5. Services 
+ A radio button with
+- Standard services : search box with defined services, if not found allow creation of numeric service, or services range or multiport
+- Applications (L7 filter): search box looking through DPI definitions (convert reject in drop if needed)
+6. Log checkbox (add rule number in logs to make easier finding rule)
+7. time condition
+8.Description
+
+### Rule List
+
+- each rule must have the following fields in this order:
+1. Rule id
+2. Source
+3. Rule action
+4. Destination
+5. Service 
+6. Description
+7. Action 
+
+Drag and drop will be used to change rules order
+
+### Rule id
+Rule number
+
+### Source
+
+
+
+
 # Not firewall
 
 - ~Try to remove application header~
