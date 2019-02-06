@@ -59,12 +59,13 @@ The aim is to allow admin to understand in the most simple way the rule flow
 3. Quick rule (checkbox) -> rule acts on every connection, also on related and established
 4. Destination (same as source)
 5. Services 
+
  A radio button with
 - Standard services : search box with defined services, if not found allow creation of numeric service, or services range or multiport
 - Applications (L7 filter): search box looking through DPI definitions (convert reject in drop if needed)
 6. Log checkbox (add rule number in logs to make easier finding rule)
-7. time condition
-8.Description
+7. Time condition
+8. Description
 
 ### Rule List
 
@@ -83,6 +84,20 @@ Drag and drop will be used to change rules order
 Rule number
 
 ### Source
+- If Role : font of same color of the role - Mouseover show Network and label (s) if present
+- If Host /Network/range : font of same colour of the role the object belong  - Mouseover : specifications on ip addresses , descriptions ...
+- If inverted ! sign before the source
+
+### Rule Action
+- show quick 
+- show log if enabled
+- show action on green or red with an icon (es. arrow)
+
+### Destination
+
+same as source
+
+
 
 
 
