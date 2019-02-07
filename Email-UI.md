@@ -20,7 +20,7 @@ whitelist: To + From
 dkim
 guide for client config (port 587, etc)
 
-# Novità
+# New features
 * sender transport (sender based smarthost)
 * antivirus signatures selection
 * stats per domnin (mbox, quota, etc)
