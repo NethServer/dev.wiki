@@ -62,10 +62,11 @@ Invert checkbox
  A radio button with
 - Standard services : search box with defined services, if not found allow creation of numeric service, or services range or multiport
 - Applications (L7 filter): search box looking through DPI definitions (convert reject in drop if needed)
-4. Log checkbox (add rule number in logs to make easier finding rule)
-5. Time condition
-6. Rule Action (accept, reject, drop)
-7. Quick rule (checkbox) -> rule acts on every connection, also on related and established
+
+4. Rule Action (accept, reject, drop)
+5. Log checkbox (add rule number in logs to make easier finding rule)
+6. Quick rule (checkbox) -> rule acts on every connection, also on related and established
+7. Time condition
 8. Description
 
 ### Rule List
@@ -77,7 +78,7 @@ Invert checkbox
 4. Destination
 5. Service 
 6. Description
-7. Action 
+7. Action (edit, delete...)
 
 Drag and drop will be used to change rules order
 
@@ -98,7 +99,18 @@ Rule number
 
 same as source
 
+### Service 
+- Show service as name and protocol/port, trunk to a limited number of characters - mouseover show details (es: show full service , e.g. multiports...)
+- Show time condition if present
 
+6. Description
+-Show a description of service
+7. Action (edit, delete...)
+- default: edit
+- others: disable/enable, copy, delete - use icons instead of (or together with) text  where possible
+
+### Others:
+It would be great for troubleshooting pourposes to permits enable log on all rules (temporary override) in order to find via firewall.log file what rule match a certain tipe of traffic
 
 
 
