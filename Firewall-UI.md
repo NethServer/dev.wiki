@@ -56,16 +56,16 @@ The aim is to allow admin to understand in the most simple way the rule flow
 
 Invert checkbox 
 
-2. Rule Action (accept, reject, drop)
-3. Quick rule (checkbox) -> rule acts on every connection, also on related and established
-4. Destination (same as source)
-5. Services 
+2. Destination (same as source)
+3. Services 
 
  A radio button with
 - Standard services : search box with defined services, if not found allow creation of numeric service, or services range or multiport
 - Applications (L7 filter): search box looking through DPI definitions (convert reject in drop if needed)
-6. Log checkbox (add rule number in logs to make easier finding rule)
-7. Time condition
+4. Log checkbox (add rule number in logs to make easier finding rule)
+5. Time condition
+6. Rule Action (accept, reject, drop)
+7. Quick rule (checkbox) -> rule acts on every connection, also on related and established
 8. Description
 
 ### Rule List
