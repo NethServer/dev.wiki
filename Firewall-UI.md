@@ -53,7 +53,8 @@ The aim is to allow admin to understand in the most simple way the rule flow
   A radio button with
 - Role (green, blue, orange, red, hotspot, vpn , firewall) (ivpn?ovpn? it would be great;-))
 - Obj :search on host(s)hostgrp,network(s), zone : if doesn't match allow to create a rule with a numeric value
-- Invert checkbox 
+
+  Invert checkbox 
 
 2. Rule Action (accept, reject, drop)
 3. Quick rule (checkbox) -> rule acts on every connection, also on related and established
