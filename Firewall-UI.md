@@ -61,7 +61,8 @@ Invert checkbox
 
  A radio button with
 - Standard services : search box with defined services, if not found allow creation of numeric service, or services range or multiport 
-  Invert checkbox (only for this kind of service, not valid for DPI)
+
+  Invert checkbox (only for this kind of services, not valid for DPI)
 
 - Applications (L7 filter): search box looking through DPI definitions (convert reject in drop if needed)
 
