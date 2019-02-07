@@ -52,7 +52,7 @@ The aim is to allow admin to understand in the most simple way the rule flow
 
   A radio button with
 - Role (green, blue, orange, red, hotspot, vpn , firewall) (ivpn?ovpn? it would be great;-))
-- Obj :search on host(s)hostgrp,network(s), zone : if doesn't match allow to create a rule with a numeric value
+- Obj :search on host(s)hostgrp,network(s), zone : if doesn't match allow to create a rule with a numeric value (ip address)
 
 Invert checkbox 
 
