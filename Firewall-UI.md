@@ -95,6 +95,8 @@ Rule number
 - If Role : font of same color of the role - Mouseover show Network and label (s) if present
 - If Host /Network/range : font of same colour of the role the object belong  - Mouseover : specifications on ip addresses , descriptions ...
 - If inverted ! sign before the source
+- Great to have : a separate colour for VPN remote hosts and networks (e.g. violet) + a special mark for "roadwarrior" hosts or "net to net" remote networks  (often in complex environments roadwarrior traffic is used to go to remote networks connected via ipsec or openvpn tunnes)
+
 
 ### Rule Action
 - show quick 
