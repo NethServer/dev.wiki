@@ -60,7 +60,9 @@ Invert checkbox
 3. Services 
 
  A radio button with
-- Standard services : search box with defined services, if not found allow creation of numeric service, or services range or multiport
+- Standard services : search box with defined services, if not found allow creation of numeric service, or services range or multiport 
+  Invert checkbox (only for this kind of service, not valid for DPI)
+
 - Applications (L7 filter): search box looking through DPI definitions (convert reject in drop if needed)
 
 4. Rule Action (accept, reject, drop)
@@ -68,6 +70,9 @@ Invert checkbox
 6. Quick rule (checkbox) -> rule acts on every connection, also on related and established
 7. Time condition
 8. Description
+
+#### For advanced view:
+Allow to choose an interface for source and destination.
 
 ### Rule List
 
@@ -103,9 +108,9 @@ same as source
 - Show service as name and protocol/port, trunk to a limited number of characters - mouseover show details (es: show full service , e.g. multiports...)
 - Show time condition if present
 
-6. Description
+### Description
 -Show a description of service
-7. Action (edit, delete...)
+### Action (edit, delete...)
 - default: edit
 - others: disable/enable, copy, delete - use icons instead of (or together with) text  where possible
 
