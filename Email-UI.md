@@ -1,3 +1,12 @@
+# Server usage
+1. local delivery (to mailbox)
+2. relay to other system
+
+# Work Patterns (sysadmin daily operations)
+1. new email address
+2. new alias
+3. view group members
+
 # UI
 * report
   * mail queue
