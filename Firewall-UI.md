@@ -1,6 +1,8 @@
 ## Diagnostics
  - Conntrack list, delete, delete all
  - `iftop -t` (yum install iftop), with execRaw
+## Objects
+- service: protocol TCPUDP not found in protocol list
 
 ## WAN
 - ~Hide graph by default~
