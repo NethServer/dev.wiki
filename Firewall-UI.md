@@ -51,24 +51,24 @@ The aim is to allow admin to understand in the most simple way the rule flow
 1. Source
 
   A radio button with
-- Role (green, blue, orange, red, hotspot, vpn , firewall) (ivpn?ovpn? it would be great;-))
+- Role (green, blue, orange, red, ~hotspot~, vpn , firewall) (ivpn?ovpn? it would be great;-))
 - Obj :search on host(s)hostgrp,network(s), zone : if doesn't match allow to create a rule with a numeric value (ip address)
 
-Invert checkbox 
+~Invert checkbox~
 
-2. Destination (same as source)
+2. Destination (same as Source)
 3. Services 
 
  A radio button with
 - Standard services : search box with defined services, if not found allow creation of numeric service, or services range or multiport 
 
-  Invert checkbox (only for this kind of services, not valid for DPI)
+  ~Invert checkbox (only for this kind of services, not valid for DPI)~
 
 - Applications (L7 filter): search box looking through DPI definitions (convert reject in drop if needed)
 
 4. Rule Action (accept, reject, drop)
 5. Log checkbox (add rule number in logs to make easier finding rule)
-6. Quick rule (checkbox) -> rule acts on every connection, also on related and established
+6. ~Quick rule (checkbox) -> rule acts on every connection, also on related and established~
 7. Time condition
 8. Description
 
@@ -93,8 +93,8 @@ Rule number
 
 ### Source
 - If Role : font of same color of the role - Mouseover show Network and label (s) if present
-- If Host /Network/range : font of same colour of the role the object belong  - Mouseover : specifications on ip addresses , descriptions ...
-- If inverted ! sign before the source
+- If Host /Network/range : font of same color of the role the object belong  - Mouseover : specifications on ip addresses , descriptions ...
+- ~If inverted ! sign before the source~
 - Great to have : a separate colour for VPN remote hosts and networks (e.g. violet) + a special mark for "roadwarrior" hosts or "net to net" remote networks  (often in complex environments roadwarrior traffic is used to go to remote networks connected via ipsec or openvpn tunnes)
 
 
