@@ -11,7 +11,7 @@
 
 ## Port forward
 - ~~Add support to comma-separated source port~~
-- Limit protocol selection
+- Supported protocols: TCP/UDP, TCP, UDP, GRE, AH, ESP, ICMP. Only TCP, UDP, TCP/UDP can select source and destination ports 
 - Permit WAN ip with checkbox
 
 ## yellow hints
@@ -53,7 +53,14 @@ A search box looking through :
 Inverted source/dest/object not allowed to ensure more readability and avoid unwanted behavior
 
 
+#### Validation
 
+- check if source and destination belong to the same zone
+
+#### Read
+
+- role list
+- l7 applications
 
 
 ### Rule List
