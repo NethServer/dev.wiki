@@ -13,6 +13,7 @@
 - ~~Add support to comma-separated source port~~
 - Supported protocols: TCP/UDP, TCP, UDP, GRE, AH, ESP. Only TCP, UDP, TCP/UDP can select source and destination ports 
 - Permit WAN ip with checkbox
+- Permit use of firewall object in "allow from" field
 
 ## yellow hints
 
