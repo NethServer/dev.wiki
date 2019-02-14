@@ -18,8 +18,7 @@
 
 ## Firewall Objects
 - ~~remove time conditions from firewall objects, put them in a separate section , they will be shared with content filter~~
-- Tab order:  Host (s) -  Host groups - Network (s) - IP Range - Zones - Services
-- Allow add more hosts or network to one entry (alias)
+- ~~Allow add more hosts or network to one entry (alias)~~
 - When creating an object on rule, propagate the object usage
 
 
