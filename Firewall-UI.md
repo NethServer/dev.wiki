@@ -32,7 +32,7 @@ The aim is to allow admin to understand in the most simple way the rule flow
 
 A search box looking through :
 - Roles (green, blue, orange, red, ~hotspot~, vpn , firewall) (ivpn?ovpn? it would be great;-))
-**role Any not presente anymore!**
+**role Any not present anymore!**
 - Obj :search on host(s)hostgrp,network(s), zone : if doesn't match allow to create a rule with a numeric value (ip address)
 
 
