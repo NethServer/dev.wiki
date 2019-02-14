@@ -12,7 +12,8 @@
 - Add QoS rules
 
 ## Port forward
-- Add support to comma-separated source port
+- ~~Add support to comma-separated source port~~
+- Limit protocol selection
 - Permit WAN ip with checkbox
 
 ## yellow hints
