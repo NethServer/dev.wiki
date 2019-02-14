@@ -1,8 +1,6 @@
 ## Diagnostics
  - Conntrack list, delete, delete all
  - `iftop -t` (yum install iftop), with execRaw
-## Objects
-- service: protocol TCPUDP not found in protocol list
 
 ## WAN
 - if active backup, highlight primary red
@@ -19,9 +17,10 @@
 ## yellow hints
 
 ## Firewall Objects
-- remove time conditions from firewall objects, put them in a separate section , they will be shared with content filter 
+- ~~remove time conditions from firewall objects, put them in a separate section , they will be shared with content filter~~
 - Tab order:  Host (s) -  Host groups - Network (s) - IP Range - Zones - Services
 - Allow add more hosts or network to one entry (alias)
+- When creating an object on rule, propagate the object usage
 
 
 ## Firewall Rules
@@ -54,7 +53,7 @@ A search box looking through :
 7. Time conditions
 8. Allow to choose an interface for source and destination (?)
 
-Inverted source/dest/object not allowed to ensure more readability and avoid unwanted behaviour
+Inverted source/dest/object not allowed to ensure more readability and avoid unwanted behavior
 
 
 
