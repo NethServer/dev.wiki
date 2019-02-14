@@ -29,14 +29,12 @@ The aim is to allow admin to understand in the most simple way the rule flow
 
 1. Source
 
-A search box looking through :
+A search box looking through objects and roles:
 - Roles (green, blue, orange, red, ~hotspot~, vpn , firewall) (ivpn?ovpn? it would be great;-))
 **role Any not present anymore!**
 - Obj :search on host(s)hostgrp,network(s), zone : if doesn't match allow to create a rule with a numeric value (ip address)
 
-
-
-2. Destination (same as Source)
+2. Destination (same as Source): this should be filtered based on Source selection
 3. Services 
 
 A search box looking through :
