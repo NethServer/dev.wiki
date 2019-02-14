@@ -62,6 +62,7 @@ Inverted source/dest/object not allowed to ensure more readability and avoid unw
 
 - role list
 - l7 applications
+- policies
 
 
 ### Rule List
