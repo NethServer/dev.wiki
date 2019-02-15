@@ -10,15 +10,12 @@
 - Add QoS rules
 
 ## Port forward
-- ~~Add support to comma-separated source port~~
-- Supported protocols: TCP/UDP, TCP, UDP, GRE, AH, ESP. Only TCP, UDP, TCP/UDP can select source and destination ports 
 - Permit WAN ip with checkbox
 - Permit use of firewall object in "allow from" field
 
 ## yellow hints
 
 ## Firewall Objects
-- ~~remove time conditions from firewall objects, put them in a separate section , they will be shared with content filter~~
 - ~~Allow add more hosts or network to one entry (alias)~~
 - When creating an object on rule, propagate the object usage
 
@@ -60,8 +57,6 @@ Inverted source/dest/object not allowed to ensure more readability and avoid unw
 
 #### Read
 
-- role list
-- l7 applications
 - policies
 
 
@@ -109,13 +104,13 @@ same as source
 - others: disable/enable, copy, delete - use icons instead of (or together with) text  where possible
 
 ### Others:
-It would be great for troubleshooting pourposes to permits enable log on all rules (temporary override) in order to find via firewall.log file what rule match a certain tipe of traffic
+It would be great for troubleshooting purposes to permits enable log on all rules (temporary override) in order to find via firewall.log file what rule match a certain type of traffic
 
-## Firewall Rules
+## Firewall services Rules
 A separate section that shows rules for services of firewall itself (e.g. httpd-admin, ssh, dnsmasq and so on...)
 
 -The list must show all firewall services rules (like the tab network service of the actual neth-gui)
--The user can create its own rules only for specific firewal service
+-The user can create its own rules only for specific firewall service
 
 ### Firewall Rules creation
 
