@@ -139,7 +139,22 @@ Don't allow to create new services nor to choose through "standard" services
 7. Time conditions
 8. Allow to choose an interface for source and destination (?)
 
+#### API
 
+The modification API should maintain a copy of the original db before the rules are applied.
+The same db could be used to revert the configuration after apply.
+
+## General settings
+
+Configure following options:
+- ExternalPing
+- MACValidation
+- MACValidationPolicy
+- Policy
+- NFQ (?)
+
+The API should also take care of:
+- set the "modified" flag do display the "Applu rules" button inside the UI
 
 
 
