@@ -25,8 +25,7 @@ Listed group and user have only one limitation: they can't edit delegation profi
 
 ### Known bugs
 
-- An admin user, when accessing the "Settings" page, has access only to the "Change password" form. The user should have access to all available settings
-
+The `config getprop admins group` must not display any select box because it's not editable. The groups should list all granted pages 
 
 ## Main menu
 
