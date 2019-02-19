@@ -67,3 +67,10 @@ An applications which uses multi-level APIs (eg. `/usr/libexec/nethserver/api/ne
   ```
   Cmnd_Alias DOMAINADMINS = /usr/libexec/nethserver/api/*/*/*
   ```
+
+## Dashboard
+
+TODO
+
+- remove link if the user doesn't have the permission
+- remove the reboot button if the user doesn't have the permission (visible only to admins)
