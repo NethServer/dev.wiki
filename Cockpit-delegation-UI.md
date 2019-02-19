@@ -26,11 +26,7 @@ Listed group and user have only one limitation: they can't edit delegation profi
 ### Known bugs
 
 - An admin user, when accessing the "Settings" page, has access only to the "Change password" form. The user should have access to all available settings
-- An applications which uses multi-level APIs (eg. `/usr/libexec/nethserver/api/nethserver-firewall-base/objects`) are not accessible by delegated users.
-  Possible fix inside `/etc/sudoers.d/30_nethserver_cockpit_roles`:
-  ```
-  Cmnd_Alias DOMAINADMINS = /usr/libexec/nethserver/api/*/*/*
-  ```
+
 
 ## Main menu
 
@@ -47,6 +43,22 @@ Alternative solution:
 
 ## System
 
+Access to system section can be selectively granted to a group.
+Example: members of group 'backuppers' can have access to the "Backup" page but not to the "Certificates" one
+
+### Known bugs
+
+An admin user, when accessing the "Settings" page, has access only to the "Change password" form. The user should have access to all available settings
+
 ## Applications
 
-## Problems
+Access to application can be granted for the full application.
+Example: members of group 'firewallers' can have access to the whole firewall application and can't be limited to specific pages like port forwards.
+
+### Known bugs
+
+An applications which uses multi-level APIs (eg. `/usr/libexec/nethserver/api/nethserver-firewall-base/objects`) are not accessible by delegated users.
+  Possible fix inside `/etc/sudoers.d/30_nethserver_cockpit_roles`:
+  ```
+  Cmnd_Alias DOMAINADMINS = /usr/libexec/nethserver/api/*/*/*
+  ```
