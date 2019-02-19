@@ -34,6 +34,17 @@ Listed group and user have only one limitation: they can't edit delegation profi
 
 ## Main menu
 
+The main menu should be changed accordingly to the user delegation profile, but this is quite hard to implement.
+
+Failed implementation:
+
+- create a manifest override for each user: every time there is a change in a group, the system should loop on each user home and change the menu accordingly to the profile
+- hide items using JavaScript: the menu loading is quite slow also the menu blinks on every page change
+
+Alternative solution:
+
+- do not hide main menu items, the user can access all listed pages but the page should display a "Permission denied" error if the user doesn't have the delegation for the page
+
 ## System
 
 ## Applications
