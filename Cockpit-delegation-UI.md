@@ -2,6 +2,13 @@
 
 Delegate access to specific panels to selected users.
 
+Associated PRs:
+- https://github.com/NethServer/nethserver-cockpit/pull/50
+- https://github.com/NethServer/nethserver-cockpit/pull/49
+- https://github.com/NethServer/nethserver-cockpit/pull/48
+- https://github.com/NethServer/nethserver-cockpit/pull/47
+- https://github.com/NethServer/nethserver-cockpit/pull/38
+
 ## Profile configuration
 
 Each system group can have a delegation profile which describes what pages can be accessed by the users inside the group. The configuration is accessible from the group modification forum inside the "Users" page, under the "System" section.
