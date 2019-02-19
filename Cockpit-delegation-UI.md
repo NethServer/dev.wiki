@@ -74,3 +74,4 @@ TODO
 
 - remove link if the user doesn't have the permission
 - remove the reboot button if the user doesn't have the permission (visible only to admins)
+- when you are a user you want to see all applications of cockpit and the older application of nethgui
