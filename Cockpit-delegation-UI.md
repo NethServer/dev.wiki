@@ -19,12 +19,11 @@ For each group the root user can select:
 - zero, one or more pages under the "System" section
 - zero, one or more installed applications
 
-### Special user and group
+### Special admin group
 
-- The group listed inside `config getprop admins group` must have access to all pages
-- The user listed inside `config getprop admins user` must have access to all pages
+The group listed inside `config getprop admins group` must have access to all pages.
 
-Listed group and user have only one limitation: they can't edit delegation profiles.
+Such group has only one limitation: it can't edit delegation profiles.
 
 ### Open problems
 
