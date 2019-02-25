@@ -4,10 +4,7 @@
 
 ## WAN
 - if active backup, highlight primary red
-- Add divert rules list
 
-## Traffic shaping
-- Add QoS rules
 
 ## Port forward
 - Permit WAN ip with checkbox
@@ -46,18 +43,9 @@ A search box looking through :
 #### Advanced
 6. Log checkbox (add rule number in logs to make easier finding rule)
 7. Time conditions
-8. Allow to choose an interface for source and destination (?)
+8. ~Allow to choose an interface for source and destination (?)~
 
 Inverted source/dest/object not allowed to ensure more readability and avoid unwanted behavior
-
-
-#### Validation
-
-- check if source and destination belong to the same zone
-
-#### Read
-
-- policies
 
 
 ### Rule List
@@ -104,13 +92,8 @@ same as source
 - others: disable/enable, copy, delete - use icons instead of (or together with) text  where possible
 
 ### Others:
-It would be great for troubleshooting purposes to permits enable log on all rules (temporary override) in order to find via firewall.log file what rule match a certain type of traffic
+~It would be great for troubleshooting purposes to permits enable log on all rules (temporary override) in order to find via firewall.log file what rule match a certain type of traffic~
 
-## Firewall services Rules
-A separate section that shows rules for services of firewall itself (e.g. httpd-admin, ssh, dnsmasq and so on...)
-
--The list must show all firewall services rules (like the tab network service of the actual neth-gui)
--The user can create its own rules only for specific firewall service
 
 ### Firewall Rules creation
 
@@ -137,24 +120,6 @@ Don't allow to create new services nor to choose through "standard" services
 #### Advanced
 6. Log checkbox (add rule number in logs to make easier finding rule)
 7. Time conditions
-8. Allow to choose an interface for source and destination (?)
-
-#### API
-
-The modification API should maintain a copy of the original db before the rules are applied.
-The same db could be used to revert the configuration after apply.
-
-## General settings
-
-Configure following options:
-- ExternalPing
-- MACValidation
-- MACValidationPolicy
-- Policy
-- NFQ (?)
-
-The API should also take care of:
-- ~set the "modified" flag do display the "Apply rules" button inside the UI~
 
 
 
