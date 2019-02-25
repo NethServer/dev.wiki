@@ -11,7 +11,7 @@
 
 ## Port forward
 - Permit WAN ip with checkbox
-- Permit use of firewall object in "allow from" field
+- ~Permit use of firewall object in "allow from" field~
 
 ## yellow hints
 
