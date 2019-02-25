@@ -17,7 +17,7 @@
 
 ## Firewall Objects
 - ~~Allow add more hosts or network to one entry (alias)~~
-- When creating an object on rule, propagate the object usage
+- ~When creating an object on rule, propagate the object usage~
 
 
 ## Firewall Rules
@@ -154,7 +154,7 @@ Configure following options:
 - NFQ (?)
 
 The API should also take care of:
-- set the "modified" flag do display the "Applu rules" button inside the UI
+- ~set the "modified" flag do display the "Apply rules" button inside the UI~
 
 
 
