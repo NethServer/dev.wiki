@@ -72,6 +72,6 @@ An applications which uses multi-level APIs (eg. `/usr/libexec/nethserver/api/ne
 
 TODO
 
-- remove link if the user doesn't have the permission
-- remove the reboot button if the user doesn't have the permission (visible only to admins)
+- ~~remove link if the user doesn't have the permission~~
+- ~~remove the reboot button if the user doesn't have the permission (visible only to admins)~~
 - In the application menu, when you are a user you want to see all applications of cockpit and the older application of nethgui
