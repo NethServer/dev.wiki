@@ -65,4 +65,4 @@ Any time the code changes the compiler will build the new files:
 npm run watch
 ```
 
-You can access your application using: `https://<server_address>:9090/nethserver-firewall-base
+You can access your application using: `https://<server_address>:9090/nethserver-firewall-base`
