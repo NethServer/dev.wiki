@@ -21,20 +21,19 @@ git clone https://github.com/NethServer/nethserver-firewall-base
 
 # Building the source
 
+Install all npm requirements:
+
 ```
 cd nethserver-firewall-base/ui
 npm install
 npm install -D webpack-cli
 ```
-
-# Enabling the cockpit module
-
 For development, you usually want to run your module straight out of the git
 tree. To do that, link that to the location were `cockpit-bridge` looks for packages:
 
 ```
 mkdir -p ~/.local/share/cockpit
-ln -s `pwd`/dist ~/.local/share/cockpit/nethserver-firewall-base
+ln -sf `pwd`/dist ~/.local/share/cockpit/nethserver-firewall-base
 ```
 
 # Enable Vue watcher
@@ -58,21 +57,12 @@ Example:
 }
 ```
 
-Make sure 
+# Start and live build
 
+The below command starts a compilation task that watch the filesystem for changes.
+Any time the code changes the compiler will build the new files:
 ```
-diff --git a/ui/package.json b/ui/package.json
-index 8937b90..c6c70d0 100644
---- a/ui/package.json
-+++ b/ui/package.json
-@@ -3,6 +3,7 @@
-   "version": "0.1.0",
-   "private": true,
-   "scripts": {
-+    "watch": "vue-cli-service build --watch",
-     "serve": "vue-cli-service serve",
-     "build": "vue-cli-service build"
-   },
+npm run watch
 ```
 
-
+You can access your application using: `https://<server_address>:9090/nethserver-firewall-base
