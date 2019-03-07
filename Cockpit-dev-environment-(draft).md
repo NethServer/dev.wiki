@@ -57,7 +57,7 @@ Example:
 }
 ```
 
-# Start and live build
+# Start live build
 
 The below command starts a compilation task that watch the filesystem for changes.
 Any time the code changes the compiler will build the new files:
