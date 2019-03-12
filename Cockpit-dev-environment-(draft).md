@@ -40,7 +40,7 @@ ln -sf `pwd`/dist ~/.local/share/cockpit/nethserver-firewall-base
 
 If not present, add the following command inside `package.json`, under `scripts` section:
 ```
-"vue-cli-service build --watch"
+"watch":"vue-cli-service build --watch"
 ```
 Example:
 ```json
