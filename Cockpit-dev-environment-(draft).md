@@ -1,40 +1,3 @@
-To ease the UI development with VueJS, run VueJS compiler on NS.
-
-Inspired by: https://github.com/cockpit-project/starter-kit
-
-# Preliminary steps
-
-Install nodejs 8 required by VueJS:
-
-```
-curl --silent --location https://rpm.nodesource.com/setup_8.x | sudo bash -
-yum install nodejs gcc-c++ make
-```
-
-# Getting the source
-
-Access your NethServer then use this commands to check out the source:
-
-```
-git clone https://github.com/NethServer/nethserver-firewall-base
-```
-
-# Building the source
-
-Install all npm requirements:
-
-```
-cd nethserver-firewall-base/ui
-npm install
-npm install -D webpack-cli
-```
-For development, you usually want to run your module straight out of the git
-tree. To do that, link that to the location were `cockpit-bridge` looks for packages:
-
-```
-mkdir -p ~/.local/share/cockpit
-ln -sf `pwd`/dist ~/.local/share/cockpit/nethserver-firewall-base
-```
 
 # Enable Vue watcher
 
@@ -66,3 +29,43 @@ npm run watch
 ```
 
 You can access your application using: `https://<server_address>:9090/nethserver-firewall-base`
+
+
+# Running VueJS on NethServer
+
+If you do not have a Linux machine as development environment, you can also build your code directly on NethServer, but this is **NOT recommended**.
+
+Inspired by: https://github.com/cockpit-project/starter-kit
+
+## Install the dependencies
+
+Install nodejs 8 required by VueJS:
+
+```
+curl --silent --location https://rpm.nodesource.com/setup_8.x | sudo bash -
+yum install nodejs gcc-c++ make git
+```
+
+## Get the source
+
+Clone the application repository:
+```
+git clone https://github.com/NethServer/nethserver-firewall-base
+```
+
+## Build the source
+
+Install all npm requirements:
+
+```
+cd nethserver-firewall-base/ui
+npm install
+npm install -D webpack-cli
+```
+For development, you usually want to run your module straight out of the git
+tree. To do that, link that to the location were `cockpit-bridge` looks for packages:
+
+```
+mkdir -p ~/.local/share/cockpit
+ln -sf `pwd`/dist ~/.local/share/cockpit/nethserver-firewall-base
+```
