@@ -61,7 +61,9 @@ Install all npm requirements:
 cd nethserver-firewall-base/ui
 npm install
 npm install -D webpack-cli
+npm run build
 ```
+
 For development, you usually want to run your module straight out of the git
 tree. To do that, link that to the location were `cockpit-bridge` looks for packages:
 
@@ -69,3 +71,5 @@ tree. To do that, link that to the location were `cockpit-bridge` looks for pack
 mkdir -p ~/.local/share/cockpit
 ln -sf `pwd`/dist ~/.local/share/cockpit/nethserver-firewall-base
 ```
+
+Access Cockpit web interface at `https://<your_server>:9090`.
