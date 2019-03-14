@@ -69,6 +69,7 @@
   - show error status from mailq
 * Filter (as Nethgui) + ~~p3scan~~ + throughput chart
 * Transport (Domains+DKIM+disclaimer, SMTP access, Always Bcc)
+  - advanced props (helohost)
 * Mailboxes (user+shared, Quota usage, Mail retriever/getmail)
 * Mail addresses (aliases)
   - expand alias -> recipients list
