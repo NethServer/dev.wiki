@@ -66,6 +66,7 @@
 
 * Dashboard
 * Mail queue (Cfg queue params, Queue status table)
+  - show error status from mailq
 * Filter (as Nethgui) + ~~p3scan~~ + throughput chart
 * Transport (Domains+DKIM+disclaimer, SMTP access, Always Bcc)
 * Mailboxes (user+shared, Quota usage, Mail retriever/getmail)
