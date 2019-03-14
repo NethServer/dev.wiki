@@ -57,3 +57,14 @@ guide for client config (port 587, etc)
 # Notes
 
 * Donʼt do SPF/DKIM/DMARC checking on emails pulled from a remote mailbox
+
+# Cockpit UI
+
+* Dashboard
+* Mail queue (Cfg queue params, Queue status table)
+* Filter (as Nethgui) + p3scan + throughput chart
+* Transport (Domains+disclaimer, SMTP access, Always Bcc)
+* Mailboxes (user+shared, Quota usage, Mail retriever/getmail)
+* Addresses/mail aliases
+* Log
+* About
