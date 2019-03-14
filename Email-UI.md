@@ -65,7 +65,7 @@ guide for client config (port 587, etc)
 * Dashboard
 * Mail queue (Cfg queue params, Queue status table)
 * Filter (as Nethgui) + ~~p3scan~~ + throughput chart
-* Transport (Domains+disclaimer, SMTP access, Always Bcc)
+* Transport (Domains+DKIM+disclaimer, SMTP access, Always Bcc)
 * Mailboxes (user+shared, Quota usage, Mail retriever/getmail)
 * Addresses/mail aliases
 * Log
