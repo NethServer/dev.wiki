@@ -24,10 +24,10 @@
 * log email
 * getmail
 
-blacklist: From
-whitelist: To + From
-dkim
-guide for client config (port 587, etc)
+- blacklist: From
+- whitelist: To + From
+- dkim
+- guide for client config (port 587, etc)
 
 # New features
 * sender transport (sender based smarthost)
