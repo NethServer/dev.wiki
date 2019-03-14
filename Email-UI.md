@@ -39,6 +39,8 @@ guide for client config (port 587, etc)
 * rate limit
 * error in mailq queue
 * dynamic group distribution list
+* mailboxes "private" addresses
+* Custom Postfix myhostname (ns8)
 
 # todo
 
@@ -67,6 +69,6 @@ guide for client config (port 587, etc)
 * Filter (as Nethgui) + ~~p3scan~~ + throughput chart
 * Transport (Domains+DKIM+disclaimer, SMTP access, Always Bcc)
 * Mailboxes (user+shared, Quota usage, Mail retriever/getmail)
-* Addresses/mail aliases
+* Mail addresses (aliases)
 * Log
 * About
