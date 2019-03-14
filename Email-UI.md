@@ -70,5 +70,7 @@ guide for client config (port 587, etc)
 * Transport (Domains+DKIM+disclaimer, SMTP access, Always Bcc)
 * Mailboxes (user+shared, Quota usage, Mail retriever/getmail)
 * Mail addresses (aliases)
+  - expand alias -> recipients list
+  - expand mailbox -> inbound aliases
 * Log
 * About
