@@ -38,6 +38,7 @@ guide for client config (port 587, etc)
 * blacklist per ip / network
 * rate limit
 * error in mailq queue
+* dynamic group distribution list
 
 # todo
 
