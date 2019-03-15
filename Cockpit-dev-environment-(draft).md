@@ -30,7 +30,7 @@ npm run watch
 
 You can access your application using: `https://<server_address>:9090/nethserver-firewall-base`
 
-**WARNING**: To make this work, CSP must be disabled in Cockpit manifest.
+**WARNING**: To make this work, CSP must be disabled in Cockpit manifest. See [Chrome extension](https://chrome.google.com/webstore/detail/disable-content-security/ieelmcmcagommplceebfedjlakkhpden)
 
 # Running VueJS on NethServer
 
