@@ -1,5 +1,6 @@
+# Running Vue JS on the developer machine
 
-# Enable Vue watcher
+## Enable Vue watcher
 
 If not present, add the following command inside `package.json`, under `scripts` section:
 ```
@@ -20,7 +21,7 @@ Example:
 }
 ```
 
-# Start live build
+## Start live build
 
 The below command starts a compilation task that watch the filesystem for changes.
 Any time the code changes the compiler will build the new files:
