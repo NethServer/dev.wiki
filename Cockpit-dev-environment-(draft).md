@@ -43,7 +43,7 @@ You can access your application using: `https://<server_address>:9090/nethserver
 
 ### rsync
 
-If you prefer to not use sshfs, just watch for changes and rsync the files from the workstation machine to the NethServer machine.
+If you prefer to not use sshfs, just watch for changes and rsync the files from the developer workstation to the NethServer machine.
 
 Example for the core package:
 ```
