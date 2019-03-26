@@ -29,9 +29,30 @@ Any time the code changes the compiler will build the new files:
 npm run watch
 ```
 
+## Use built files
+
+### sshfs 
+
+Mount the `dist` directory from the NethServer machine using sshfs to access the developer machine.
+
+Command example (to be executed on the NethServer machine):
+```
+sshfs myuser@192.168.1.1:/home/myuser/projects/nethserver/nethserver-mail/ui/dist /usr/share/cockpit/nethserver-mail/ -o nonempty
+```
 You can access your application using: `https://<server_address>:9090/nethserver-firewall-base`
 
-**WARNING**: To make this work, CSP must be disabled in Cockpit manifest. See [Chrome extension](https://chrome.google.com/webstore/detail/disable-content-security/ieelmcmcagommplceebfedjlakkhpden)
+### rsync
+
+If you prefer to not use sshfs, just watch for changes and rsync the files from the workstation machine to the NethServer machine.
+
+Example for the core package:
+```
+while inotifywait  index.html app.js ; do rsync -av index.html app.js 192.168.5.246:/usr/share/cockpit/nethserver/; done
+```
+## Content Security Policy (CSP)
+
+To make this work, CSP must be disabled in Cockpit manifest because the live build uses inline JavaScript `eval`.
+Otherwise use a browser extension to disable the CSP for the development server (see [Chrome extension](https://chrome.google.com/webstore/detail/disable-content-security/ieelmcmcagommplceebfedjlakkhpden))
 
 # Running VueJS on NethServer
 
