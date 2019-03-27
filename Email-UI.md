@@ -73,6 +73,7 @@
 * Mailboxes (user/group/public mailbox)
   - expand mailbox -> inbound aliases
   - for users only: quota usage, mail retriever/getmail
+  - for groups, choose delivery type: copy or shared (as ns6)
 * Mail addresses (aliases)
   - expand alias -> recipients list
 * Log
