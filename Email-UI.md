@@ -70,9 +70,10 @@
 * Filter (as Nethgui) + ~~p3scan~~ + throughput chart
 * Transport (Domains+DKIM+disclaimer, SMTP access, Always Bcc)
   - advanced props (helohost)
-* Mailboxes (user/group/public mailbox; for users only: quota usage, mail retriever/getmail)
+* Mailboxes (user/group/public mailbox)
+  - expand mailbox -> inbound aliases
+  - for users only: quota usage, mail retriever/getmail
 * Mail addresses (aliases)
   - expand alias -> recipients list
-  - expand mailbox -> inbound aliases
 * Log
 * About
