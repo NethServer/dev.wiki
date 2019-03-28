@@ -65,16 +65,25 @@
 # Cockpit UI
 
 * Dashboard
-* Mail queue (Cfg queue params, Queue status table)
+* Mail queue (Queue status table, actions: resend, delete )
   - show error status from mailq
 * Filter (as Nethgui) + ~~p3scan~~ + throughput chart
-* Transport (Domains+DKIM+disclaimer, SMTP access, Always Bcc)
+* Send (?)
   - advanced props (helohost)
+  - SMTP access/relay policies
+  - Link to system smarthost
+  - User-specific smarthost (future) 
+* Domains (Domains+DKIM+disclaimer)
 * Mailboxes (user/group/public mailbox)
+  - global settings (IMAP, POP3, encrypt, global quota, global spam retention)
   - expand mailbox -> inbound aliases
   - for users only: quota usage, mail retriever/getmail
   - for groups, choose delivery type: copy or shared (as ns6)
 * Mail addresses (aliases)
   - expand alias -> recipients list
+* Settings (?)
+  - "Root can log in as another user" (dovecot master user)
+  - Cfg queue params: lifetime, qsize
+  - Always Bcc
 * Log
 * About
