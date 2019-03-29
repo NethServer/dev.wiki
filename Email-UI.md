@@ -72,9 +72,11 @@
   - advanced props (helohost)
   - SMTP access/relay policies
   - Link to system smarthost
+  - Sender validation
   - User-specific smarthost (future) 
 * Domains (Domains+DKIM+disclaimer)
 * Mailboxes (user/group/public mailbox)
+  - "Root can log in as another user" (dovecot master user)
   - global settings (IMAP, POP3, encrypt, global quota, global spam retention)
   - expand mailbox -> inbound aliases
   - for users only: quota usage, mail retriever/getmail
@@ -82,7 +84,6 @@
 * Mail addresses (aliases)
   - expand alias -> recipients list
 * Settings (?)
-  - "Root can log in as another user" (dovecot master user)
   - Cfg queue params: lifetime, qsize
   - Always Bcc
 * Log
