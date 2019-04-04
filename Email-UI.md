@@ -83,6 +83,7 @@
   - for groups, choose delivery type: copy or shared (as ns6)
 * Mail addresses (aliases)
   - expand alias -> recipients list
+* Connectors configuration
 * Settings (?)
   - Cfg queue params: lifetime, qsize
   - Always Bcc
