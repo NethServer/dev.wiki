@@ -18,7 +18,7 @@ Actual situation:
 
 Redesign
 --------
-5 menù items
+8 menù items
  - Dashboard (stats)
 
  - Proxy, general configuration (actually in Proxy and Cache), Bypass (source and destination), destinations are: sites, domains, ip, cidr, fw objects not in green; source are host,ip or cidr if not authenticated, users and groups otherwise
