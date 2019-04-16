@@ -25,7 +25,7 @@ Redesign
 * safe ports
 * proxy port 
 
-Useful to have an "info" (like the one in network) that shows  trusted networks (that are)
+Useful to have an "info" (like the one in network) that shows  trusted networks (they are allowed to use the proxy)
 
  - Proxy rules
 
