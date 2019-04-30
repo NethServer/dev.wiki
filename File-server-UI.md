@@ -1,5 +1,3 @@
-# File server UI
-
 ## Module features
 
 Available
