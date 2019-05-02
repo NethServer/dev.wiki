@@ -28,6 +28,9 @@ Planned
   - Time machine support (vfs_fruit) (?)
 - Auditing
   - Display data from smbaudit
+- Logs
+  - [Client specific logging](https://wiki.samba.org/index.php/Client_specific_logging)
+- About
 
 ## Shared folder object attributes
 
