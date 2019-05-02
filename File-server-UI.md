@@ -11,11 +11,6 @@ Available
 Planned
 
 - Quota for users, groups, shared folders (xfs_quota)
-- GPO -- *should it go to a separate AD app?*
-  - Logon/logoff audit (https://github.com/DavidePrincipi/gpoaudit)
-  - Home drive letter
-  - Roaming profile 
-  - ...
 
 ## Cockpit UI
 
@@ -30,6 +25,9 @@ Planned
   - Full control grant behavior `{inherit, creator}`
   - Domain Admins home$ full control
   - Domain Admins shared folders full control
+  - Time machine support (vfs_fruit) (?)
+- Auditing
+  - Display data from smbaudit
 
 ## Shared folder object attributes
 
