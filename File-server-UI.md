@@ -30,6 +30,7 @@ Planned
   - Display data from smbaudit
 - Logs
   - [Client specific logging](https://wiki.samba.org/index.php/Client_specific_logging)
+  - log list: log.smbd, log.winbind, log.nmbd
 - About
 
 ## Shared folder object attributes
