@@ -3,9 +3,11 @@
     • Icon style should be similar to others → remove apache official logo
       
 Virtual hosts
+
         ◦ Label review: "actions" and "lists, "edit" must have the first capital letter
         ◦ The "Password" should have a button with an “eye” icon to display and hide the field
         ◦ When editing the default vhost: Uncaught (in promise) 
+
         ◦ Creation form:
             ▪ the key should be calculated by the API and hidden to the user since it doesn’t give any usefull info to the user (API example: https://github.com/NethServer/nethserver-squid/blob/master/api/proxy/create#L39)
             ▪ Display "Virtual host names" as first field (maybe add a “+” button add multiple host names or a simple text-area)
