@@ -6,7 +6,7 @@
 
 - Label review: "actions" and "lists, "edit" must have the initial letter capitalized
 - The "Password" should have a button with an “eye” icon to display and hide the field
-- ~~ When editing the default vhost: Uncaught (in promise) ~~ (stephdl 20190527)
+- ~~When editing the default vhost: Uncaught (in promise)~~ (stephdl 20190527)
 
 - Creation form:
      - the key should be calculated by the API and hidden to the user since it doesn’t give any useful info to the user (API example: https://github.com/NethServer/nethserver-squid/blob/master/api/proxy/create#L39)
