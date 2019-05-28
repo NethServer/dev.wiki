@@ -5,12 +5,12 @@
 ### Virtual hosts
 
 - Label review: "actions" and "lists, "edit" must have the first capital letter
--The "Password" should have a button with an “eye” icon to display and hide the field
--When editing the default vhost: Uncaught (in promise) 
+- The "Password" should have a button with an “eye” icon to display and hide the field
+- When editing the default vhost: Uncaught (in promise) 
 
--Creation form:
+- Creation form:
      - the key should be calculated by the API and hidden to the user since it doesn’t give any usefull info to the user (API example: https://github.com/NethServer/nethserver-squid/blob/master/api/proxy/create#L39)
-     -Display "Virtual host names" as first field (maybe add a “+” button add multiple host names or a simple text-area)
+     - Display "Virtual host names" as first field (maybe add a “+” button add multiple host names or a simple text-area)
      - Advanced: Allow access, require HTTP authentication, SSL encrypted, root directory listing 
      - FTP: move away from the main dialog. A new dialog to set the password is needed. Report if the virtual host has FTP access enabled in the Virtual Host list. For now, move it under Advanced section.
      - Remove "User name" for FTP access and HTTP authentication -(in the future we could add an extra “User” field to customize the authentication). If FTP or HTTP auth is enabled, display the user in the Virtual Host list
