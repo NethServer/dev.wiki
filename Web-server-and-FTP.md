@@ -5,7 +5,7 @@
 ### Virtual hosts
 
 - Label review: "actions" and "lists, "edit" must have the initial letter capitalized
-- The "Password" should have a button with an “eye” icon to display and hide the field
+- ~~The "Password" should have a button with an “eye” icon to display and hide the field~~ stephdl 20190603
 - ~~When editing the default vhost: Uncaught (in promise)~~ (stephdl 20190527)
 
 - Creation form:
