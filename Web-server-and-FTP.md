@@ -18,7 +18,7 @@
      - ~~DNS record creation will be automatic, the user should be informed with a text-info (see public mailbox page)~~ STEPHDL 20190528
      - ~~On virtual host delete, inform the user that the DNS alias will not be deleted~~ stephdl 20190528
 
-- The empty state doesn't have the same look and feel of other pages (see https://www.patternfly.org/pattern-library/communication/empty-state/)
+- ~~The empty state doesn't have the same look and feel of other pages (see https://www.patternfly.org/pattern-library/communication/empty-state/)~~ default vhost is alway here stephdl 20190606
 
 ### Reverse proxy
 - Unify path and virtual host type on a single form: the user shouldn’t see any difference
