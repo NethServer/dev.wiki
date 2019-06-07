@@ -1,6 +1,6 @@
 ### Bug founds
 
-- Icon style should be similar to others → remove apache official logo
+- Icon style should be similar to others → ~~remove apache official logo~~ stephdl20190606
       
 ### Virtual hosts
 
