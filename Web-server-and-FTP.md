@@ -21,10 +21,10 @@
 - ~~The empty state doesn't have the same look and feel of other pages (see https://www.patternfly.org/pattern-library/communication/empty-state/)~~ default vhost is alway here stephdl 20190606
 
 ### Reverse proxy
-- Unify path and virtual host type on a single form: the user shouldn’t see any difference
-- The reverse proxy page is lacking the feature check: the page is available even if nethserver-httpd-proxypass is not installed (to be decided)
-- Label review: "actions" and "lists, "edit" must have the initial letter capitalized
-- The empty state doesn't have the same look and feel of other pages (see https://www.patternfly.org/pattern-library/communication/empty-state/)
+- ~~Unify path and virtual host type on a single form: the user shouldn’t see any difference~~ stephdl 20190610
+- ~~The reverse proxy page is lacking the feature check: the page is available even if nethserver-httpd-proxypass is not installed (to be decided)~~ now proxypass UI is installed all the time
+- ~~Label review: "actions" and "lists, "edit" must have the initial letter capitalized~~ stephdl 20190610
+- ~~The empty state doesn't have the same look and feel of other pages (see https://www.patternfly.org/pattern-library/communication/empty-state/)~~ stephdl 20190610
 -  Let’s try to create a minimal form:
     - Source: it could be /path or domain. Add the “i” button to display the supported syntax
     - Destination URL (instead of Target URL?)
