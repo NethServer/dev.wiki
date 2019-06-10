@@ -26,8 +26,8 @@
 - ~~Label review: "actions" and "lists, "edit" must have the initial letter capitalized~~ stephdl 20190610
 - ~~The empty state doesn't have the same look and feel of other pages (see https://www.patternfly.org/pattern-library/communication/empty-state/)~~ stephdl 20190610
 -  Let’s try to create a minimal form:
-    - Source: it could be /path or domain. Add the “i” button to display the supported syntax
-    - Destination URL (instead of Target URL?)
+    - ~~Source: it could be /path or domain. Add the “i” button to display the supported syntax~~ stephdl 201906
+    - ~~Destination URL (instead of Target URL?)~~ stephdl 201906
     - Create a “live label” which displays the mapping between source and destination something like “/path” → “http://...”
     - Description
     - Non-editable field should be hidden
