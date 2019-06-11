@@ -31,7 +31,8 @@
     - Create a “live label” which displays the mapping between source and destination something like “/path” → “http://...”
     - Description
     - ~~Non-editable field should be hidden~~
-    - Advanced: allow from CIDR, certificate selection, accept invalid SSL, forward http header
+    - ~~Advanced: allow from CIDR, certificate selection, accept invalid SSL, forward http header~~ stephdl 20190611
+    - ~~textarea for ValidFrom~~ stephdl 20190611
     - ~~DNS record creation will be automatic, the user should be informed with a text-info (see public mailbox page)~~ stephdl 20190610
     - ~~On reverse proxy delete, inform the user that the DNS alias will not be deleted~~ stephdl 20190610
 
