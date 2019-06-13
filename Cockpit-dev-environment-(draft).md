@@ -31,11 +31,23 @@ Example:
 }
 ```
 
-## Use built files 
+## Use compiled files 
+
+It's time to load the compiled code into the NethServer machine. There two main alternatives:
+- sshfs: mount your dev machine directly into your NethServer machine
+- rsync: copy the files to the NethServer machine
+
+After, you can access your application using: `https://<server_address>:9090/<application-name>`
+
+To which modules Cockpit is using, execute:
+```
+cockpit-bridge --packages
+```
 
 ### sshfs 
 
 Mount the `dist` directory from the NethServer machine using sshfs to access the developer machine.
+Please note that your dev machine must be reachable from the NethServer machine using SSH.
 
 Command example for an application (eg. nethserver-mail):
 ```
@@ -50,8 +62,6 @@ ln -s /usr/share/cockpit/nethserver/applications/ /root/.local/share/cockpit/net
 ln -s /usr/share/cockpit/nethserver/libs/ /root/.local/share/cockpit/nethserver
 ```
 
-You can access your application using: `https://<server_address>:9090/nethserver-firewall-base`
-
 ### rsync
 
 If you prefer to not use sshfs, just watch for changes and rsync the files from the developer workstation to the NethServer machine.
@@ -64,5 +74,3 @@ while inotifywait  index.html app.js ; do rsync -av index.html app.js 192.168.5.
 
 To make this work, CSP must be disabled in Cockpit manifest because the live build uses inline JavaScript `eval`.
 Otherwise use a browser extension to disable the CSP for the development server (see [Chrome extension](https://chrome.google.com/webstore/detail/disable-content-security/ieelmcmcagommplceebfedjlakkhpden))
-
-Access Cockpit web interface at `https://<your_server>:9090`.
