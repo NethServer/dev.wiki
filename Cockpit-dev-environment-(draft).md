@@ -31,21 +31,25 @@ Example:
 }
 ```
 
-## Use built files
+## Use built files 
 
 ### sshfs 
 
 Mount the `dist` directory from the NethServer machine using sshfs to access the developer machine.
 
-Command example (to be executed on the NethServer machine):
+Command example for an application (eg. nethserver-mail):
 ```
 sshfs myuser@192.168.1.1:/home/myuser/projects/nethserver/nethserver-mail/ui/dist /usr/share/cockpit/nethserver-mail/ -o nonempty
 ```
-sshfs giacomo@192.168.5.22:/home/giacomo/projects/nethserver/rpms/nethserver-cockpit/ui/dist /root/.local/share/cockpit/nethserver
 
+Command example for the main `nethserver` application:
+```
+sshfs myuser@192.168.1.1:/home/myuser/projects/nethserver/nethserver/ui/dist /usr/share/cockpit/nethserver/ -o nonempty
 ln -s /usr/share/cockpit/nethserver/manifest.json /root/.local/share/cockpit/nethserver
 ln -s /usr/share/cockpit/nethserver/applications/ /root/.local/share/cockpit/nethserver
 ln -s /usr/share/cockpit/nethserver/libs/ /root/.local/share/cockpit/nethserver
+```
+
 You can access your application using: `https://<server_address>:9090/nethserver-firewall-base`
 
 ### rsync
