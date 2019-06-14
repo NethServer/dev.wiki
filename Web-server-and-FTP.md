@@ -39,8 +39,8 @@
 
 ### Dashboard: 
 - ~~Pie chart: unify all types into 3 categories (running, idle, spare)~~ (stephdl 20190528). If possible transform the pie chart to a gauge where the maximum is read from workers status output 
-- Statistics: ok, use a big number with a small measure uni
-- Information: display as counters (see samba or proxy dashboard)
+- ~~Statistics: ok, use a big number with a small measure uni~~ stephdl 20190613
+- ~~Information: display as counters (see samba or proxy dashboard)~~ stephdl 20190613
 - General idea: try to refactor a bit to have a more uniform look&feel
       
 ### About e Logs: OK
