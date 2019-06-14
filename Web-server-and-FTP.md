@@ -54,8 +54,8 @@ Icons ?
 
 ## Applications list entry
 
-1. Fix capital in app title: Web *s*erver
-2. App description: `Provides FTP and apache virtualhost/proxypass` -> `Web server configuration with named virtual hosts and reverse proxy`
+~~1. Fix capital in app title: Web *s*erver~~
+~~2. App description: `Provides FTP and apache virtualhost/proxypass` -> `Web server configuration with named virtual hosts and reverse proxy`~~
 
 ## Dashboard
 
