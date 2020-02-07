@@ -44,7 +44,25 @@ The procedure of enabling 2FA has more or less the following steps
 
 Just to give an idea the interface could display
 
-     TODO
+    Scan and install the QR code in your OTP device app:
+
+            +-----------------+
+            |          E      |
+            |. .        .     |
+            | o o o      +    |
+            |  + .oo  . = o   |
+            | . oo.ooS * *    |
+            |  .o.o+oo+ = B   |
+            |    o==o .. X .  |
+            |    .o+....+o+   |
+            |      .o.. o+.   |
+            +-----------------+
+
+    Enter the verification code [____________]
+
+    Recovery codes [Download] [Print]
+
+    [Save] [Cancel]
 
 
 ## Disabling 2FA
