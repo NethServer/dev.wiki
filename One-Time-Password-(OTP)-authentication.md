@@ -1,4 +1,4 @@
-# One Time Password (OTP) authentication
+
 
 OTP is an additional authentication factor that enhances the verification of the user's identity.
 
