@@ -18,12 +18,12 @@ Enforce OTP in SSH and Cockpit services
 We want to implement the following workflow:
 
 1. The OTP is initially disabled for the user
-1. The user logs in on Cockpit
-1. He goes to the `System > Settings > Password` page
-1. He decides to enable and configure OTP - more on this later
+1. The user logs in Cockpit
+1. The use goes to the `System > Settings > Password` page
+1. The use decides to enable and configure OTP - more on this later
 1. After confirmation OTP authentication is enabled
 
-Next time he logs in on Cockpit or SSH, the system requires a password and a OTP to log in successfully.
+Next time the user logs in Cockpit or SSH, the system requires a password and a OTP to log in successfully.
 
 ## Constraints
 
