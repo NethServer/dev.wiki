@@ -56,10 +56,11 @@ sshfs myuser@192.168.1.1:/home/myuser/projects/nethserver/nethserver-mail/ui/dis
 
 Command example for the main `nethserver` application:
 ```
-sshfs myuser@192.168.1.1:/home/myuser/projects/nethserver/nethserver/ui/dist /usr/share/cockpit/nethserver/ -o nonempty
-ln -s /usr/share/cockpit/nethserver/manifest.json /root/.local/share/cockpit/nethserver
-ln -s /usr/share/cockpit/nethserver/applications/ /root/.local/share/cockpit/nethserver
-ln -s /usr/share/cockpit/nethserver/libs/ /root/.local/share/cockpit/nethserver
+mkdir -p /root/.local/share/cockpit/nethserver/
+sshfs myuser@192.168.1.1:/home/myuser/projects/nethserver/nethserver/ui/dist /root/.local/share/cockpit/nethserver/ -o nonempty
+ln -sf /usr/share/cockpit/nethserver/manifest.json /root/.local/share/cockpit/nethserver
+ln -sf /usr/share/cockpit/nethserver/applications/ /root/.local/share/cockpit/nethserver
+ln -sf /usr/share/cockpit/nethserver/libs/ /root/.local/share/cockpit/nethserver
 ```
 
 ### rsync
