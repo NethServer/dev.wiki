@@ -31,8 +31,8 @@ see test below
 
 - nethserver-httpd-admin
 
-this policy has a more restricted cipher list than the httpd one, but we still use TLS1.1 and TLS 1.0
 `/etc/httpd/admin-conf/httpd.conf`
+this policy has a more restricted cipher list than the httpd one, but we still use TLS1.1 and TLS 1.0
 
 - mattermost (the createlinks expand the configuration zz_mattermost.conf) FIXME: why ?
 
