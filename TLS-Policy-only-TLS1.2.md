@@ -1,8 +1,8 @@
-We are analysing to remove TLS 1.0 and TLS 1.1 that suffer some vulnerabilities some years, even if we could mitigate them. We have started a discussion on the [community forum](https://community.nethserver.org/t/tls-policy-vs-pci-compliance/12843)
+We are analysing to remove TLS 1.0 and TLS 1.1 that suffer some vulnerabilities some years, even if we could mitigate them. We have started a discussion on the [community forum](https://community.nethserver.org/t/tls-policy-vs-pci-compliance/12843), the purpose is to propose only TLS1.2 by a newer TLS policy, but The sysadmin will enable it on his own by a drop box.
 
 ## Services 
 
-We have several services that the event `tls-policy-save` changes the tls protocol or the allowed cipher list. Each service needs to implement their changes from its configuration files listed below.
+The event `tls-policy-save` changes the tls protocol or the allowed cipher list of several services. Each service needs to implement their changes from its configuration files listed below.
 
 
 - nethserver-directory
