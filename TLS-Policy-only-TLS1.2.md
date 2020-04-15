@@ -99,3 +99,11 @@ We could test with .testss.sh it will restrict to only TLS1.2, we can see that w
  OpenSSL 1.1.1b (Debian)      TLSv1.2 DHE-RSA-AES256-GCM-SHA384, 2048 bit DH  
  Thunderbird (60.6)           TLSv1.2 ECDHE-RSA-AES256-GCM-SHA384, 256 bit ECDH (P-256)
 ```
+
+### Progress or not for security
+
+We have increased the security of connection however testssl.sl still complains that we use cipher 128 and 256 bits
+
+` Average: SEED + 128+256 Bit CBC ciphers       offered`
+
+` LUCKY13 (CVE-2013-0169), experimental     potentially VULNERABLE, uses cipher block chaining (CBC) ciphers with TLS. Check patches`
