@@ -4,7 +4,9 @@ We have several services that the event `tls-policy-save` changes the tls protoc
 
 
 - nethserver-directory
-an action update the TLS by ldapmodify nethserver-directory-tlspolicy
+
+an [action](https://github.com/NethServer/nethserver-directory/blob/master/root/etc/e-smith/events/actions/nethserver-directory-tlspolicy) update the TLS by ldapmodify
+
 - nethserver-mail
 
 `etc/dovecot/dovecot.conf`
