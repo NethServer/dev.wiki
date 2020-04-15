@@ -1,6 +1,8 @@
 We are analysing to remove TLS 1.0 and TLS 1.1 that suffer some vulnerabilities some years, even if we could mitigate them. We have started a discussion on the [community forum](https://community.nethserver.org/t/tls-policy-vs-pci-compliance/12843)
 
-We have several services that the event `tls-policy-save` changes the tls protocol or the allowed cipher list
+## Services 
+
+We have several services that the event `tls-policy-save` changes the tls protocol or the allowed cipher list. Each service needs to implement their changes from its configuration files listed below.
 
 
 - nethserver-directory
@@ -9,19 +11,27 @@ an [action](https://github.com/NethServer/nethserver-directory/blob/master/root/
 
 - nethserver-mail
 
+
 `etc/dovecot/dovecot.conf`
+we use a quite similar list of cipher than httpd
+
 `/etc/postfix/main.cf`
+We provide a `may` configuration for compatibility, maybe we do not use tls if the remote server cannot use it
 
 - ejabberd
+
+we use a quite similar list of cipher than httpd
 
 `/etc/ejabberd/ejabberd.yml`
 
 - nethserver-httpd
 
 `/etc/httpd/conf.d/nethserver.conf`
+see test below 
 
 - nethserver-httpd-admin
 
+this policy has a more restricted cipher list than the httpd one, but we still use TLS1.1 and TLS 1.0
 `/etc/httpd/admin-conf/httpd.conf`
 
 - mattermost (the createlinks expand the configuration zz_mattermost.conf) FIXME: why ?
