@@ -13,16 +13,15 @@ an [action](https://github.com/NethServer/nethserver-directory/blob/master/root/
 
 
 `etc/dovecot/dovecot.conf`
-we use a quite similar list of cipher than httpd
+We use a similar list of cipher than httpd
 
 `/etc/postfix/main.cf`
-We provide a `may` configuration for compatibility, maybe we do not use tls if the remote server cannot use it
+We provide a `may` configuration for compatibility, maybe we do not use tls if the remote server cannot use it. We use a similar list of cipher than httpd
 
 - ejabberd
 
-we use a quite similar list of cipher than httpd
-
 `/etc/ejabberd/ejabberd.yml`
+We use a similar list of cipher than httpd
 
 - nethserver-httpd
 
@@ -32,7 +31,7 @@ see test below
 - nethserver-httpd-admin
 
 `/etc/httpd/admin-conf/httpd.conf`
-this policy has a more restricted cipher list than the httpd one, but we still use TLS1.1 and TLS 1.0
+This policy has a more restricted cipher list than the httpd one, but we still use TLS1.1 and TLS 1.0
 
 - mattermost (the createlinks expand the configuration zz_mattermost.conf) FIXME: why ?
 
