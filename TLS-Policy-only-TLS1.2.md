@@ -1,5 +1,9 @@
 We are analysing to remove TLS 1.0 and TLS 1.1 that suffer some vulnerabilities some years, even if we could mitigate them. We have started a discussion on the [community forum](https://community.nethserver.org/t/tls-policy-vs-pci-compliance/12843), the purpose is to propose only TLS1.2 by a newer TLS policy, but The sysadmin will enable it on his own by a dropdown.
 
+we have some documentation available, one from redhat (check each services): https://access.redhat.com/articles/1462183
+
+https://bettercrypto.org/
+
 ## Services 
 
 The event `tls-policy-save` changes the tls protocol or the allowed cipher list of several services. Each service needs to implement their changes from its configuration files listed below.
