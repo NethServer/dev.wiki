@@ -31,7 +31,9 @@ The case 3 could temporarily "hide" 1 and 2 with a false result, but there are w
  
 2. the cronjob opens a state file (see below) and compares the new counters with the previous ones
 
-3. if at least one counter results increased the `changed` attribute is set with the current timestamp. "deltas" is updated accordingly. See the state file structure below
+3. if at least one counter results increased the `changed` attribute is set with the current timestamp. `deltas` is updated accordingly, and the state file is overwritten with the new information. See the state file structure below
+
+4. a simple Facter plugin reads the file contents and adds them to the system facts. 
 
 
 ## State file structure
@@ -51,3 +53,8 @@ This is the file written at 1595347246 seconds since the Unix Epoch. That instan
     }
 }
 ```
+
+## Fact search
+
+As the Facter plugins actually sends the above data, the `changed` attribute represents a simple way to find those installations that generally have new events in the last day. Individual `deltas` values helps can be the key to find specific problems for given services.
+
