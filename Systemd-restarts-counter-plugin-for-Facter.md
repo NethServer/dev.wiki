@@ -1,10 +1,10 @@
-# Systemd restarts counter plugin for Facter
+
 
 Collecting the count of automatic service restarts caused by daemon crashes and other critical conditions can help to determine the severity of a bug, how big is its spread.
 
 This is the proposal of a plugin for Facter that collects the count of daemon crashes (events).
 
-## Analysis
+# Analysis
 
 The events count can be extrapolated from `/var/log/messages` and its archives.
 
@@ -21,7 +21,7 @@ About point B the change can be actually
 
 The case 3 could temporarily "hide" 1 and 2 with a false result, but there are ways to mitigate and work around this issue.
 
-## Implementation proposal
+# Implementation proposal
 
 1. every day a cronjob analyses `/var/log/messages` and its archives, counting the occurrences of systemd lines causing an automatic
    restart of a service. This is an example:
@@ -36,7 +36,7 @@ The case 3 could temporarily "hide" 1 and 2 with a false result, but there are w
 4. a simple Facter plugin reads the file contents and adds them to the system facts. 
 
 
-### State file structure
+## State file structure
 
 This is the file written at 1595347246 seconds since the Unix Epoch. That instant the cronjob found an increment of 1 of netdata.service ABRT counter. Also we can see that in the past (at 1594936800) the asterisk.service KILL counter was increased of 2.
 
@@ -54,7 +54,7 @@ This is the file written at 1595347246 seconds since the Unix Epoch. That instan
 }
 ```
 
-### Fact search
+## Fact search
 
 As the Facter plugins actually sends the above data, the `changed` attribute represents a simple way to find those installations that generally have new events in the last day. Individual `deltas` values helps can be the key to find specific problems for given services.
 
