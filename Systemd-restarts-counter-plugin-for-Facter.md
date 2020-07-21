@@ -36,7 +36,7 @@ The case 3 could temporarily "hide" 1 and 2 with a false result, but there are w
 4. a simple Facter plugin reads the file contents and adds them to the system facts. 
 
 
-## State file structure
+### State file structure
 
 This is the file written at 1595347246 seconds since the Unix Epoch. That instant the cronjob found an increment of 1 of netdata.service ABRT counter. Also we can see that in the past (at 1594936800) the asterisk.service KILL counter was increased of 2.
 
@@ -54,7 +54,7 @@ This is the file written at 1595347246 seconds since the Unix Epoch. That instan
 }
 ```
 
-## Fact search
+### Fact search
 
 As the Facter plugins actually sends the above data, the `changed` attribute represents a simple way to find those installations that generally have new events in the last day. Individual `deltas` values helps can be the key to find specific problems for given services.
 
