@@ -1,6 +1,6 @@
 
 
-Collecting the count of automatic service restarts caused by daemon crashes and other critical conditions can help to determine the severity of a bug, how big is its spread.
+Collecting the count of automatic service restarts caused by daemon crashes and other critical conditions can help to determine the severity of a bug, how widespread is it.
 
 This is the proposal of a plugin for Facter that collects the count of daemon crashes (events).
 
