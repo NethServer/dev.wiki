@@ -42,17 +42,23 @@ This is the file written at 1595347246 seconds since the Unix Epoch. That instan
 
 ```json
 {
-    "counters": {
-        "netdata.service@6/ABRT": 10,
-        "asterisk.service@9/KILL": 3
-    },
     "changed": 1595347246,
-    "deltas": {
-        "netdata.service@6/ABRT": [1595347246, 1],
-        "asterisk.service@9/KILL": [1594936800, 2]
+    "counters": {
+        "netdata.service@6/ABRT": {
+            "count": 10,
+            "delta": 1,
+            "changed": 1595347246
+        },
+        "asterisk.service@9/KILL": {
+            "count": 3,
+            "delta": 2,
+            "changed": 1594936800
+        }
     }
 }
 ```
+
+
 
 ## Fact search
 
