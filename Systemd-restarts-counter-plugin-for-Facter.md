@@ -20,7 +20,7 @@ About point B the change can be actually
 2) **The counter was increased**, because at least one new event occurred. This is the notable event that should lead to an action.
 3) The counter decreased, because a log archive was expunged.
 
-The case 3 could temporarily "hide" 1 and 2 with a false result, but there are ways to mitigate this issue. Furthermore in the typical logrotate configuration (52 weekly logs covering 1 year of backlog) an log expunge is likely to not hide relevant present events.
+The case 3 could temporarily "hide" 1 and 2 with a false result, but there are ways to mitigate this issue. Furthermore in the typical logrotate configuration (52 weekly logs covering 1 year of backlog) a log expunge is likely to not hide relevant present events.
 
 # Implementation proposal
 
