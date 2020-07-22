@@ -63,5 +63,5 @@ This is the file written at 1595347246 seconds since the Unix Epoch. That instan
 
 ## Fact search
 
-As the Facter plugins actually sends the above data, the `changed` attribute represents a simple way to find those installations that generally have new events in the last day. Individual `deltas` values can be the key to find specific problems for given services.
+As the Facter plugins actually sends the above data, the `changed` attribute represents a simple way to find those installations that generally have new events in the last day. Individual `delta` values can be the key to find specific problems for given services.
 
