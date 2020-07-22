@@ -10,16 +10,17 @@ The events count can be extrapolated from `/var/log/messages` and its archives.
 
 The information we need to find, store and send to the inventory are
 
-a. how many times an event occurred in the logs
-b. if a change in the counter occurred since a previous check and when. This is necessary to intercept a trend.
+a) how many times an event occurred in the logs
+
+b) if a change in the counter occurred since a previous check and when. This is necessary to intercept a trend.
 
 About point B the change can be actually
 
 1) No change at all. The counter is still the same.
 2) **The counter was increased**, because at least one new event occurred. This is the notable event that should lead to an action.
-3) The counter appears as decreased, because a log archive was expunged.
+3) The counter decreased, because a log archive was expunged.
 
-The case 3 could temporarily "hide" 1 and 2 with a false result, but there are ways to mitigate and work around this issue.
+The case 3 could temporarily "hide" 1 and 2 with a false result, but there are ways to mitigate this issue. Furthermore in the typical logrotate configuration (52 weekly logs covering 1 year of backlog) an log expunge is likely to not hide relevant present events.
 
 # Implementation proposal
 
