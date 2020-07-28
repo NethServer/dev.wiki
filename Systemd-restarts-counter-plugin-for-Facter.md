@@ -29,6 +29,8 @@ The case 3 could temporarily "hide" 1 and 2 with a false result, but there are w
 
        # zgrep -F  ', status=' /var/log/messages* 
        /var/log/messages-20200524.gz:May 21 03:22:27 nethservice systemd: netdata.service: main process exited, code=killed, status=6/ABRT
+
+   The command above takes **less than one second to run** on a cheap server with one year of zipped log archives.
  
 2. the cronjob opens a state file (see below) and compares the new counters with the previous ones
 
